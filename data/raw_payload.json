@@ -3046,31 +3046,39 @@
         "Mon Cala"
       ]
     },
-    "Eggus Gobbus": {
+    "Jack o' zanti": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
+        "SKIN_TO": "Gozanti",
+        "ERA": 2,
+        "RARITY": "Limited",
         "PREVIOUS": "N/A",
-        "ERA": 1
+        "FACTION": "Empire"
       },
       "Game_Stats": {
-        "HULL_DPS": 0,
-        "HULL": 300000,
-        "PRICE": 1,
-        "SPAWN_COOLDOWN": 3,
-        "MAX_HULL": 300000,
-        "SHIELD_DPS": 0,
-        "EVASIVENESS": 0,
-        "SHIELD_REGEN": 20,
+        "SPEED": 100,
+        "HULL": 2800,
+        "MAX_HULL": 2800,
+        "MAX_SHIELDS": 1250,
+        "HULL_DPS": 33,
+        "EVASIVENESS": 70,
+        "CREW": 50000,
+        "PRICE": 2000,
+        "SPAWN_COOLDOWN": 5,
+        "SHIELD_REGEN": 19,
         "PIERCE_DPS": 0,
         "ARMOR": 0,
-        "MAX_SHIELDS": 70000,
-        "SHIELDS": 70000,
-        "AA_DPS": 0,
-        "CREW": 100000,
-        "SPEED": 70
+        "SHIELD_DPS": 16,
+        "SHIELDS": 1250,
+        "AA_DPS": 33,
+        "STARFIGHTER_SPAWN_COOLDOWN": 25,
+        "COMPLIMENT": {
+          "V-19 Torrent": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Eggus Gobbus",
+      "Name": "Jack o' zanti",
       "Modifiers": []
     },
     "Belatorek": {
@@ -3102,17 +3110,17 @@
             "AMOUNT": 5,
             "DEFAULT_MODE": "Attack"
           },
-          "TIE/fn Fighter": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
+          "TIE/ca Punisher": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Attack"
           },
           "TIE/in Interceptor": {
             "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Attack"
+          "TIE/fn Fighter": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -3173,8 +3181,8 @@
         "AA_DPS": 63,
         "STARFIGHTER_SPAWN_COOLDOWN": 35,
         "COMPLIMENT": {
-          "TIE/d Defender": {
-            "AMOUNT": 8,
+          "TIE/fn Fighter": {
+            "AMOUNT": 100,
             "DEFAULT_MODE": "Intercept"
           },
           "TIE/av Avenger": {
@@ -3201,8 +3209,8 @@
             "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/fn Fighter": {
-            "AMOUNT": 100,
+          "TIE/d Defender": {
+            "AMOUNT": 8,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -3238,25 +3246,25 @@
         "AA_DPS": 24,
         "STARFIGHTER_SPAWN_COOLDOWN": 12,
         "COMPLIMENT": {
-          "Hyena": {
-            "AMOUNT": 16,
-            "DEFAULT_MODE": "Attack"
-          },
-          "Belbullab-22": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Vulture": {
-            "AMOUNT": 32,
+          "Void One": {
+            "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
           },
           "Coyote": {
             "AMOUNT": 3,
             "DEFAULT_MODE": "Attack"
           },
-          "Void One": {
-            "AMOUNT": 1,
+          "Vulture": {
+            "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
+          },
+          "Belbullab-22": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Hyena": {
+            "AMOUNT": 16,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -3411,38 +3419,43 @@
         "Star Destroyer"
       ]
     },
-    "Acclamator Transport": {
+    "Muni-spider": {
       "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Rare",
-        "PREVIOUS": "PDF Dreadnaught",
-        "ERA": 1
+        "SKIN_TO": "Munificent",
+        "ERA": 1,
+        "RARITY": "Limited",
+        "PREVIOUS": "N/A",
+        "FACTION": "Separatist"
       },
       "Game_Stats": {
         "SPEED": 50,
-        "HULL": 44200,
-        "MAX_HULL": 44200,
-        "MAX_SHIELDS": 17680,
-        "HULL_DPS": 881,
-        "EVASIVENESS": 30,
-        "CREW": 40000,
-        "PRICE": 6000,
-        "SPAWN_COOLDOWN": 0.7,
-        "SHIELD_REGEN": 272,
-        "PIERCE_DPS": 13,
-        "ARMOR": 156,
-        "SHIELD_DPS": 216,
-        "SHIELDS": 17680,
-        "AA_DPS": 14,
+        "HULL": 27200,
+        "MAX_HULL": 27200,
+        "MAX_SHIELDS": 10200,
+        "HULL_DPS": 2471,
+        "EVASIVENESS": "37",
+        "CREW": 35000,
+        "PRICE": 2600,
+        "SPAWN_COOLDOWN": 1,
+        "SHIELD_REGEN": 204,
+        "PIERCE_DPS": 20,
+        "ARMOR": 60,
+        "SHIELD_DPS": 1016,
+        "SHIELDS": 10200,
+        "AA_DPS": 12,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "LAAT": {
-            "AMOUNT": 5,
+          "Hyena": {
+            "AMOUNT": 2,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Vulture": {
+            "AMOUNT": 10,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Acclamator Transport",
+      "Name": "Muni-spider",
       "Modifiers": []
     },
     "Beezanti": {
@@ -3520,33 +3533,34 @@
         "Mon Cala"
       ]
     },
-    "MC-30c": {
+    "Warlord": {
       "Lobby_Stats": {
-        "FACTION": "Rebel",
-        "RARITY": "Epic",
-        "PREVIOUS": "DP-20",
-        "ERA": 2
+        "FACTION": "Hutt",
+        "RARITY": "Rare",
+        "PREVIOUS": "Diamond",
+        "ERA": 1
       },
       "Game_Stats": {
-        "HULL_DPS": 1517,
-        "HULL": 46000,
-        "PRICE": 7000,
-        "SPAWN_COOLDOWN": 2,
-        "MAX_HULL": 46000,
-        "SHIELD_DPS": 3399,
-        "EVASIVENESS": 50,
-        "SHIELD_REGEN": 2000,
-        "PIERCE_DPS": 2,
-        "ARMOR": 110,
-        "MAX_SHIELDS": 40000,
-        "SHIELDS": 40000,
-        "AA_DPS": 15,
-        "CREW": 70000,
-        "SPEED": 60
+        "CREW": 10000,
+        "HULL_DPS": 157,
+        "HULL": 3200,
+        "PRICE": 500,
+        "SPAWN_COOLDOWN": 0.2,
+        "MAX_HULL": 3200,
+        "SHIELD_DPS": 32,
+        "EVASIVENESS": 60,
+        "SHIELD_REGEN": 11,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 940,
+        "SHIELDS": 940,
+        "AA_DPS": 21,
+        "STARFIGHTER_SPAWN_COOLDOWN": 10000,
+        "SPEED": 50
       },
-      "Name": "MC-30c",
+      "Name": "Warlord",
       "Modifiers": [
-        "Mon Cala"
+        "Sails"
       ]
     },
     "Viscount": {
@@ -3564,7 +3578,7 @@
         "HULL_DPS": 120437,
         "EVASIVENESS": 10,
         "CREW": 500000,
-        "PRICE": 250000,
+        "PRICE": 290000,
         "SPAWN_COOLDOWN": 25,
         "SHIELD_REGEN": 11500,
         "PIERCE_DPS": 1445,
@@ -3667,13 +3681,13 @@
             "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
           "TIE/d Defender": {
             "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -3916,12 +3930,12 @@
             "AMOUNT": 10,
             "DEFAULT_MODE": "Intercept"
           },
-          "V-19 Torrent": {
-            "AMOUNT": 20,
-            "DEFAULT_MODE": "Intercept"
-          },
           "ARC-170": {
             "AMOUNT": 6,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 20,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -4030,31 +4044,32 @@
         "Unique"
       ]
     },
-    "Kapec Fleet": {
+    "GR-75": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
-        "ERA": 1
+        "FACTION": "Rebel",
+        "RARITY": "Rare",
+        "PREVIOUS": "Gozanti",
+        "ERA": 2
       },
       "Game_Stats": {
-        "HULL_DPS": 0,
-        "HULL": 100000,
-        "PRICE": 10000,
-        "SPAWN_COOLDOWN": 10,
-        "MAX_HULL": 100000,
-        "SHIELD_DPS": 0,
-        "EVASIVENESS": 0,
-        "SHIELD_REGEN": 0,
+        "CREW": 50000,
+        "HULL_DPS": 58,
+        "ABILITY": "Support",
+        "PRICE": 5000,
+        "SHIELD_DPS": 31,
+        "MAX_HULL": 20000,
+        "EVASIVENESS": 70,
+        "SPAWN_COOLDOWN": 5,
+        "SHIELD_REGEN": 128,
         "PIERCE_DPS": 0,
         "ARMOR": 0,
-        "MAX_SHIELDS": 70000,
-        "SHIELDS": 70000,
-        "AA_DPS": 0,
-        "CREW": 500000,
-        "SPEED": 0
+        "MAX_SHIELDS": 11000,
+        "SHIELDS": 11000,
+        "AA_DPS": 58,
+        "SPEED": 100,
+        "HULL": 20000
       },
-      "Name": "Kapec Fleet",
+      "Name": "GR-75",
       "Modifiers": []
     },
     "Light Shipyard": {
@@ -4114,13 +4129,13 @@
             "AMOUNT": 6,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Attack"
-          },
           "TIE/ad Automated Drone": {
             "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -4321,17 +4336,17 @@
             "AMOUNT": 3,
             "DEFAULT_MODE": "Attack"
           },
-          "Belbullab-22": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
+          "Coyote": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Attack"
           },
           "Vulture": {
             "AMOUNT": 42,
             "DEFAULT_MODE": "Intercept"
           },
-          "Coyote": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Attack"
+          "Belbullab-22": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
           },
           "Hyena": {
             "AMOUNT": 16,
@@ -4342,50 +4357,49 @@
       "Name": "Lucrehulk Battleship",
       "Modifiers": []
     },
-    "\"Purge\"": {
+    "Titan": {
       "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "ERA": 1
+        "FACTION": "Empire",
+        "RARITY": "Special",
+        "PREVIOUS": "",
+        "ERA": 2
       },
       "Game_Stats": {
         "SPEED": 35,
-        "HULL": 59500,
-        "MAX_HULL": 59500,
-        "MAX_SHIELDS": 17000,
-        "HULL_DPS": 5562,
-        "ABILITY": "SPHA-T",
-        "SPAWN_COOLDOWN": 3,
-        "EVASIVENESS": 35,
-        "CREW": 90000,
-        "PRICE": 9000,
-        "SHIELD_REGEN": 260,
-        "PIERCE_DPS": 31,
-        "ARMOR": 210,
-        "SHIELD_DPS": 2468,
-        "SHIELDS": 17000,
-        "AA_DPS": 14,
-        "STARFIGHTER_SPAWN_COOLDOWN": 25,
+        "HULL": 400000,
+        "MAX_HULL": 400000,
+        "MAX_SHIELDS": 300000,
+        "HULL_DPS": 27222,
+        "ABILITY": "Cloak",
+        "SPAWN_COOLDOWN": 20,
+        "EVASIVENESS": 6,
+        "CREW": 200000,
+        "PRICE": 40000,
+        "SHIELD_REGEN": 3600,
+        "PIERCE_DPS": 261,
+        "ARMOR": 2160,
+        "SHIELD_DPS": 11707,
+        "SHIELDS": 300000,
+        "AA_DPS": 63,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "BTL-B Y-Wing": {
-            "AMOUNT": 5,
+          "TIE/sa Bomber": {
+            "AMOUNT": 14,
             "DEFAULT_MODE": "Attack"
           },
-          "V-19 Torrent": {
-            "AMOUNT": 48,
+          "TIE/in Interceptor": {
+            "AMOUNT": 14,
             "DEFAULT_MODE": "Intercept"
           },
-          "ARC-170": {
-            "AMOUNT": 3,
+          "TIE/fn Fighter": {
+            "AMOUNT": 42,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "\"Purge\"",
+      "Name": "Titan",
       "Modifiers": [
-        "Star Destroyer",
-        "Unique"
+        "Star Destroyer"
       ]
     },
     "Hardcell": {
@@ -4637,50 +4651,47 @@
       "Name": "Ardus Kaine",
       "Modifiers": []
     },
-    "Easter ISD II": {
+    "Valiant": {
       "Lobby_Stats": {
-        "SKIN_TO": "ISD II",
-        "ERA": 2,
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Empire"
+        "FACTION": "Republic",
+        "RARITY": "Legendary",
+        "PREVIOUS": "OCF Venator",
+        "ERA": 1
       },
       "Game_Stats": {
         "SPEED": 35,
-        "HULL": 180000,
-        "MAX_HULL": 180000,
-        "MAX_SHIELDS": 103700,
-        "HULL_DPS": 12615,
+        "HULL": 110500,
+        "MAX_HULL": 110500,
+        "MAX_SHIELDS": 66300,
+        "HULL_DPS": 7774,
         "EVASIVENESS": 25,
-        "CREW": 100000,
-        "PRICE": 18500,
+        "CREW": 120000,
+        "PRICE": 13000,
         "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 1440,
-        "PIERCE_DPS": 120,
-        "ARMOR": 778,
-        "SHIELD_DPS": 6585,
-        "SHIELDS": 103700,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "SHIELD_REGEN": 995,
+        "PIERCE_DPS": 64,
+        "ARMOR": 390,
+        "SHIELD_DPS": 3619,
+        "SHIELDS": 66300,
+        "AA_DPS": 11,
+        "STARFIGHTER_SPAWN_COOLDOWN": 60,
         "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 5,
+          "NTB-630": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Attack"
           },
-          "TIE/in Interceptor": {
-            "AMOUNT": 5,
+          "V-Wing": {
+            "AMOUNT": 20,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/fn Fighter": {
-            "AMOUNT": 12,
+          "ARC-170": {
+            "AMOUNT": 6,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Easter ISD II",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
+      "Name": "Valiant",
+      "Modifiers": []
     },
     "Tagge": {
       "Lobby_Stats": {
@@ -4707,13 +4718,13 @@
         "AA_DPS": 31,
         "STARFIGHTER_SPAWN_COOLDOWN": 50,
         "COMPLIMENT": {
-          "V-19 Torrent": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Delta-7": {
             "AMOUNT": 12,
             "DEFAULT_MODE": "Attack"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -4745,56 +4756,17 @@
         "AA_DPS": 12,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "Hyena": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Vulture": {
             "AMOUNT": 10,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Hyena": {
+            "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
       "Name": "Munificent",
-      "Modifiers": []
-    },
-    "501st Acclamator I": {
-      "Lobby_Stats": {
-        "SKIN_TO": "Acclamator I",
-        "ERA": 1,
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Republic"
-      },
-      "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 34000,
-        "MAX_HULL": 34000,
-        "MAX_SHIELDS": 13600,
-        "HULL_DPS": 1834,
-        "EVASIVENESS": 50,
-        "CREW": 40000,
-        "PRICE": 2200,
-        "SPAWN_COOLDOWN": 0.7,
-        "SHIELD_REGEN": 209,
-        "PIERCE_DPS": 15,
-        "ARMOR": 145,
-        "SHIELD_DPS": 751,
-        "SHIELDS": 13600,
-        "AA_DPS": 14,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "COMPLIMENT": {
-          "V-19 Torrent": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "LAAT": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "501st Acclamator I",
       "Modifiers": []
     },
     "Mandator I": {
@@ -4978,43 +4950,37 @@
       "Name": "546 Cruiser",
       "Modifiers": []
     },
-    "Cozy Munificent": {
+    "Raider": {
       "Lobby_Stats": {
-        "SKIN_TO": "Munificent",
-        "ERA": 1,
+        "FACTION": "Empire",
         "RARITY": "Rare",
-        "PREVIOUS": "N/A",
-        "FACTION": "Separatist"
+        "PREVIOUS": "DP-20",
+        "ERA": 2
       },
       "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 35360,
-        "MAX_HULL": 35360,
-        "MAX_SHIELDS": 13260,
-        "HULL_DPS": 2471,
-        "EVASIVENESS": "37",
-        "CREW": 35000,
-        "PRICE": 2600,
-        "SPAWN_COOLDOWN": 1,
-        "SHIELD_REGEN": 265,
-        "PIERCE_DPS": 20,
-        "ARMOR": 78,
-        "SHIELD_DPS": 1016,
-        "SHIELDS": 13260,
-        "AA_DPS": 12,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "SPEED": 100,
+        "HULL_DPS": 577,
+        "HULL": 6500,
+        "PRICE": 800,
+        "SPAWN_COOLDOWN": 0.7,
+        "MAX_HULL": 6500,
+        "SHIELD_DPS": 409,
+        "EVASIVENESS": 60,
+        "SHIELD_REGEN": 200,
+        "PIERCE_DPS": 0,
+        "ARMOR": 14,
+        "MAX_SHIELDS": 2000,
+        "SHIELDS": 2000,
+        "AA_DPS": 79,
+        "CREW": 15000,
         "COMPLIMENT": {
-          "Vulture": {
-            "AMOUNT": 10,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Hyena": {
+          "TIE/fn Fighter": {
             "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Cozy Munificent",
+      "Name": "Raider",
       "Modifiers": []
     },
     "MC-75": {
@@ -5042,13 +5008,13 @@
         "AA_DPS": 29,
         "STARFIGHTER_SPAWN_COOLDOWN": 15,
         "COMPLIMENT": {
-          "T-65 X-Wing": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Y-Wing": {
             "AMOUNT": 3,
             "DEFAULT_MODE": "Attack"
+          },
+          "T-65 X-Wing": {
+            "AMOUNT": 12,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -5082,13 +5048,13 @@
         "AA_DPS": 7,
         "STARFIGHTER_SPAWN_COOLDOWN": 40,
         "COMPLIMENT": {
-          "Y-Wing": {
-            "AMOUNT": 1,
-            "DEFAULT_MODE": "Attack"
-          },
           "T-65 X-Wing": {
             "AMOUNT": 3,
             "DEFAULT_MODE": "Intercept"
+          },
+          "Y-Wing": {
+            "AMOUNT": 1,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -5097,31 +5063,39 @@
         "Mon Cala"
       ]
     },
-    "Jack o' doom": {
+    "Candy Cane Nebulon B": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
+        "SKIN_TO": "Nebulon B",
+        "ERA": 2,
         "RARITY": "Limited",
-        "PREVIOUS": "",
-        "ERA": 3
+        "PREVIOUS": "N/A",
+        "FACTION": "Rebel"
       },
       "Game_Stats": {
-        "HULL_DPS": 30979,
-        "HULL": 240000,
-        "PRICE": 50000,
-        "SPAWN_COOLDOWN": 8,
-        "MAX_HULL": 240000,
-        "SHIELD_DPS": 22361,
-        "EVASIVENESS": 25,
-        "SHIELD_REGEN": 830,
-        "PIERCE_DPS": 89,
-        "ARMOR": 576,
-        "MAX_SHIELDS": 76500,
-        "SHIELDS": 76500,
-        "AA_DPS": 122,
-        "CREW": 180000,
-        "SPEED": 14
+        "SPEED": 55,
+        "HULL": 11500,
+        "MAX_HULL": 11500,
+        "MAX_SHIELDS": 6500,
+        "HULL_DPS": 989,
+        "EVASIVENESS": 45,
+        "CREW": 30000,
+        "PRICE": 850,
+        "SPAWN_COOLDOWN": 1,
+        "SHIELD_REGEN": 100,
+        "PIERCE_DPS": 3,
+        "ARMOR": 39,
+        "SHIELD_DPS": 331,
+        "SHIELDS": 6500,
+        "AA_DPS": 15,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "ARC-170": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Jack o' doom",
+      "Name": "Candy Cane Nebulon B",
       "Modifiers": []
     },
     "Golan II": {
@@ -5262,24 +5236,24 @@
         "AA_DPS": 22,
         "STARFIGHTER_SPAWN_COOLDOWN": 25,
         "COMPLIMENT": {
-          "V-Wing": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "V-19 Torrent": {
-            "AMOUNT": 16,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "BTL-B Y-Wing": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Attack"
-          },
           "NTB-630": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Attack"
           },
           "ARC-170": {
             "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "BTL-B Y-Wing": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "V-Wing": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 16,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -5389,12 +5363,12 @@
         "AA_DPS": 14,
         "STARFIGHTER_SPAWN_COOLDOWN": 40,
         "COMPLIMENT": {
-          "Fang": {
-            "AMOUNT": 6,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Gauntlet": {
             "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Fang": {
+            "AMOUNT": 6,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -5739,46 +5713,32 @@
         "Star Destroyer"
       ]
     },
-    "Quasar": {
+    "Modular (destroyer)": {
       "Lobby_Stats": {
         "FACTION": "Empire",
-        "RARITY": "Rare",
-        "PREVIOUS": "Ton Falk",
-        "ERA": 2
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 40,
-        "HULL": 36000,
-        "MAX_HULL": 36000,
-        "MAX_SHIELDS": 16800,
-        "HULL_DPS": 571,
-        "EVASIVENESS": 50,
-        "CREW": 40000,
-        "PRICE": 2000,
+        "CREW": 80000,
+        "HULL_DPS": 7080,
+        "HULL": 110000,
+        "PRICE": 5750,
         "SPAWN_COOLDOWN": 1.5,
-        "SHIELD_REGEN": 152,
-        "PIERCE_DPS": 4,
-        "ARMOR": 43,
-        "SHIELD_DPS": 227,
-        "SHIELDS": 16800,
-        "AA_DPS": 31,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/in Interceptor": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/fn Fighter": {
-            "AMOUNT": 24,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
+        "MAX_HULL": 110000,
+        "SHIELD_DPS": 3812,
+        "EVASIVENESS": 42,
+        "SHIELD_REGEN": 800,
+        "PIERCE_DPS": 67,
+        "ARMOR": 459,
+        "MAX_SHIELDS": 50000,
+        "SHIELDS": 50000,
+        "AA_DPS": 23,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "SPEED": 35
       },
-      "Name": "Quasar",
+      "Name": "Modular (destroyer)",
       "Modifiers": []
     },
     "ISD I": {
@@ -5864,49 +5824,32 @@
       "Name": "Bulwark MKII",
       "Modifiers": []
     },
-    "ISD II": {
+    "CR-90": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Legendary",
-        "PREVIOUS": "ISD I",
+        "FACTION": "Rebel",
+        "RARITY": "Common",
+        "PREVIOUS": "Hammerhead",
         "ERA": 2
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 180000,
-        "MAX_HULL": 180000,
-        "MAX_SHIELDS": 103700,
-        "HULL_DPS": 12615,
-        "EVASIVENESS": 25,
-        "CREW": 100000,
-        "PRICE": 18500,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 1440,
-        "PIERCE_DPS": 120,
-        "ARMOR": 778,
-        "SHIELD_DPS": 6585,
-        "SHIELDS": 103700,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/in Interceptor": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/fn Fighter": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
+        "HULL_DPS": 334,
+        "HULL": 6000,
+        "PRICE": 2000,
+        "SPAWN_COOLDOWN": 0.7,
+        "MAX_HULL": 6000,
+        "SHIELD_DPS": 143,
+        "EVASIVENESS": 120,
+        "SHIELD_REGEN": 60,
+        "PIERCE_DPS": 0,
+        "ARMOR": 13,
+        "MAX_SHIELDS": 3000,
+        "SHIELDS": 3000,
+        "AA_DPS": 178,
+        "CREW": 10000,
+        "SPEED": 100
       },
-      "Name": "ISD II",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
+      "Name": "CR-90",
+      "Modifiers": []
     },
     "Assault Frigate MK I": {
       "Lobby_Stats": {
@@ -6029,51 +5972,57 @@
       "Name": "Assault Frigate MK II",
       "Modifiers": []
     },
-    "Modular (carrier)": {
+    "Venator": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
-        "ERA": 3
+        "FACTION": "Republic",
+        "RARITY": "Legendary",
+        "PREVIOUS": "Providence",
+        "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 25,
-        "HULL": 90000,
-        "MAX_HULL": 90000,
-        "MAX_SHIELDS": 48500,
-        "HULL_DPS": 3099,
-        "EVASIVENESS": 42,
-        "CREW": 80000,
-        "PRICE": 5750,
-        "SPAWN_COOLDOWN": 1.5,
-        "SHIELD_REGEN": 800,
-        "PIERCE_DPS": 22,
-        "ARMOR": 390,
-        "SHIELD_DPS": 1736,
-        "SHIELDS": 48500,
-        "AA_DPS": 112,
-        "STARFIGHTER_SPAWN_COOLDOWN": 17,
+        "SPEED": 35,
+        "HULL": 77350,
+        "MAX_HULL": 77350,
+        "MAX_SHIELDS": 22100,
+        "HULL_DPS": 4226,
+        "EVASIVENESS": 35,
+        "CREW": 100000,
+        "PRICE": 8500,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 338,
+        "PIERCE_DPS": 36,
+        "ARMOR": 221,
+        "SHIELD_DPS": 1924,
+        "SHIELDS": 22100,
+        "AA_DPS": 22,
+        "STARFIGHTER_SPAWN_COOLDOWN": 25,
         "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 8,
+          "V-Wing": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "ARC-170": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "BTL-B Y-Wing": {
+            "AMOUNT": 5,
             "DEFAULT_MODE": "Attack"
           },
-          "TIE/fn Fighter": {
-            "AMOUNT": 25,
+          "V-19 Torrent": {
+            "AMOUNT": 16,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ag Aggressor": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/ca Punisher": {
+          "NTB-630": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Attack"
           }
         }
       },
-      "Name": "Modular (carrier)",
-      "Modifiers": []
+      "Name": "Venator",
+      "Modifiers": [
+        "Star Destroyer"
+      ]
     },
     "Xyston": {
       "Lobby_Stats": {
@@ -6300,7 +6249,7 @@
         "HULL_DPS": 111709,
         "EVASIVENESS": 10,
         "CREW": 500000,
-        "PRICE": 120000,
+        "PRICE": 200000,
         "SPAWN_COOLDOWN": 25,
         "SHIELD_REGEN": 22500,
         "PIERCE_DPS": 1279,
@@ -6314,13 +6263,13 @@
             "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
           "TIE/d Defender": {
             "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -6354,13 +6303,13 @@
         "AA_DPS": 54,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "K-Wing": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Attack"
-          },
           "E-Wing": {
             "AMOUNT": 9,
             "DEFAULT_MODE": "Intercept"
+          },
+          "K-Wing": {
+            "AMOUNT": 2,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -6424,13 +6373,13 @@
             "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
-          "X-Wing": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Attack"
-          },
           "Phoenix A-Wing": {
             "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
+          },
+          "X-Wing": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -6541,17 +6490,17 @@
             "AMOUNT": 7,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ad Automated Drone": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
+          "TIE/ca Punisher": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
           },
           "VT-49 Decimator": {
             "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Attack"
+          "TIE/ad Automated Drone": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -6658,12 +6607,12 @@
         "AA_DPS": 14,
         "STARFIGHTER_SPAWN_COOLDOWN": 40,
         "COMPLIMENT": {
-          "NTB-630": {
-            "AMOUNT": 6,
-            "DEFAULT_MODE": "Intercept"
-          },
           "V-Wing": {
             "AMOUNT": 32,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "NTB-630": {
+            "AMOUNT": 6,
             "DEFAULT_MODE": "Intercept"
           },
           "Z-95 Headhunter": {
@@ -6751,7 +6700,7 @@
         "HULL_DPS": 93787,
         "EVASIVENESS": 0,
         "CREW": 500000,
-        "PRICE": 120000,
+        "PRICE": 180000,
         "SPAWN_COOLDOWN": 25,
         "SHIELD_REGEN": 15120,
         "PIERCE_DPS": 1120,
@@ -6765,12 +6714,12 @@
             "AMOUNT": 14,
             "DEFAULT_MODE": "Attack"
           },
-          "TIE/x1 Advanced": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          },
           "TIE/in Interceptor": {
             "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/x1 Advanced": {
+            "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -6957,13 +6906,13 @@
             "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/d Defender": {
-            "AMOUNT": 32,
-            "DEFAULT_MODE": "Intercept"
-          },
           "TIE/ca Punisher": {
             "AMOUNT": 14,
             "DEFAULT_MODE": "Attack"
+          },
+          "TIE/d Defender": {
+            "AMOUNT": 32,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -6999,50 +6948,34 @@
       "Name": "Acclamator II",
       "Modifiers": []
     },
-    "Christmas ISD II": {
+    "Daedalus Dreadnought": {
       "Lobby_Stats": {
-        "SKIN_TO": "ISD II",
-        "ERA": 2,
-        "RARITY": "Limited",
+        "FACTION": "Empire",
+        "RARITY": "Dev",
         "PREVIOUS": "N/A",
-        "FACTION": "Empire"
+        "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 180000,
-        "MAX_HULL": 180000,
-        "MAX_SHIELDS": 103700,
-        "HULL_DPS": 12615,
-        "EVASIVENESS": 25,
-        "CREW": 100000,
-        "PRICE": 18500,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 1440,
-        "PIERCE_DPS": 120,
-        "ARMOR": 778,
-        "SHIELD_DPS": 6585,
-        "SHIELDS": 103700,
+        "SPEED": 50,
+        "HULL": 200000,
+        "MAX_HULL": 200000,
+        "MAX_SHIELDS": 300000,
+        "HULL_DPS": 0,
+        "ABILITY": "Orbital Bombardment Particle Cannon",
+        "SPAWN_COOLDOWN": 1,
+        "CREW": 150000,
+        "PRICE": 20000,
+        "SHIELD_REGEN": 30,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "SHIELD_DPS": 0,
+        "SHIELDS": 300000,
         "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/in Interceptor": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/fn Fighter": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
+        "EVASIVENESS": 0,
+        "COMPLIMENT": []
       },
-      "Name": "Christmas ISD II",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
+      "Name": "Daedalus Dreadnought",
+      "Modifiers": []
     },
     "Subjugator": {
       "Lobby_Stats": {
@@ -7061,7 +6994,7 @@
         "SPAWN_COOLDOWN": 8,
         "EVASIVENESS": 10,
         "CREW": 280000,
-        "PRICE": 50000,
+        "PRICE": 68000,
         "SHIELD_REGEN": 5808,
         "PIERCE_DPS": 155,
         "ARMOR": 8000,
@@ -7070,13 +7003,13 @@
         "AA_DPS": 48,
         "STARFIGHTER_SPAWN_COOLDOWN": 10,
         "COMPLIMENT": {
-          "Vulture": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Hyena": {
             "AMOUNT": 14,
             "DEFAULT_MODE": "Attack"
+          },
+          "Vulture": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -7112,13 +7045,13 @@
             "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
           },
-          "Coyote": {
-            "AMOUNT": 24,
-            "DEFAULT_MODE": "Attack"
-          },
           "Belbullab-22": {
             "AMOUNT": 14,
             "DEFAULT_MODE": "Intercept"
+          },
+          "Coyote": {
+            "AMOUNT": 24,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -7486,13 +7419,13 @@
         "AA_DPS": 11,
         "STARFIGHTER_SPAWN_COOLDOWN": 50,
         "COMPLIMENT": {
-          "Delta-7": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Attack"
-          },
           "V-19 Torrent": {
             "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
+          },
+          "Delta-7": {
+            "AMOUNT": 12,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -7558,13 +7491,13 @@
         "AA_DPS": 14,
         "STARFIGHTER_SPAWN_COOLDOWN": 40,
         "COMPLIMENT": {
-          "V-Wing": {
-            "AMOUNT": 6,
-            "DEFAULT_MODE": "Intercept"
-          },
           "BTL-B Y-Wing": {
             "AMOUNT": 3,
             "DEFAULT_MODE": "Attack"
+          },
+          "V-Wing": {
+            "AMOUNT": 6,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -7596,14 +7529,14 @@
         "SHIELD_DPS": 4966,
         "SHIELDS": 243000,
         "AA_DPS": 27,
-        "STARFIGHTER_SPAWN_COOLDOWN": 15,
+        "STARFIGHTER_SPAWN_COOLDOWN": 60,
         "COMPLIMENT": {
-          "Y-Wing": {
+          "K-Wing": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
           },
           "E-Wing": {
-            "AMOUNT": 7,
+            "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -7643,17 +7576,17 @@
             "AMOUNT": 5,
             "DEFAULT_MODE": "Attack"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Attack"
+          "TIE/fn Fighter": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
           },
           "TIE/in Interceptor": {
             "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/fn Fighter": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
+          "TIE/ca Punisher": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -7662,40 +7595,32 @@
         "SSD"
       ]
     },
-    "Dorito": {
+    "Torpedo Sphere": {
       "Lobby_Stats": {
-        "FACTION": "Dev",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 1
+        "FACTION": "Empire",
+        "RARITY": "Mythic",
+        "PREVIOUS": "Xyston",
+        "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 1000,
-        "HULL_DPS": 0,
-        "HULL": 10000000000000,
-        "PRICE": 0,
-        "SPAWN_COOLDOWN": 0,
-        "MAX_HULL": 10000000000000,
-        "SHIELD_DPS": 0,
-        "EVASIVENESS": 10000000000000,
-        "SHIELD_REGEN": 1000000000000,
-        "PIERCE_DPS": 0,
-        "ARMOR": 10000000000000,
-        "MAX_SHIELDS": 10000000000000,
-        "SHIELDS": 10000000000000,
-        "AA_DPS": 0,
-        "CREW": 0,
-        "COMPLIMENT": {
-          "Smol Dorito": {
-            "AMOUNT": 300,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
+        "HULL_DPS": 30979,
+        "HULL": 240000,
+        "PRICE": 50000,
+        "SPAWN_COOLDOWN": 8,
+        "MAX_HULL": 240000,
+        "SHIELD_DPS": 22361,
+        "EVASIVENESS": 25,
+        "SHIELD_REGEN": 830,
+        "PIERCE_DPS": 89,
+        "ARMOR": 576,
+        "MAX_SHIELDS": 76500,
+        "SHIELDS": 76500,
+        "AA_DPS": 122,
+        "CREW": 180000,
+        "SPEED": 14
       },
-      "Name": "Dorito",
-      "Modifiers": [
-        "Sails"
-      ]
+      "Name": "Torpedo Sphere",
+      "Modifiers": []
     },
     "Egg Falk": {
       "Lobby_Stats": {
@@ -7782,35 +7707,44 @@
       "Name": "Providence Dreadnought",
       "Modifiers": []
     },
-    "Resurrection Allegiance": {
+    "Core Ornament": {
       "Lobby_Stats": {
-        "SKIN_TO": "Allegiance",
-        "ERA": 2,
-        "RARITY": "Limited",
+        "SKIN_TO": "Core Ship",
+        "ERA": 1,
+        "RARITY": "Rare",
         "PREVIOUS": "N/A",
-        "FACTION": "Empire"
+        "FACTION": "Separatist"
       },
       "Game_Stats": {
-        "HULL_DPS": 23395,
-        "HULL": 300000,
-        "PRICE": 40000,
-        "SPAWN_COOLDOWN": 10,
-        "MAX_HULL": 300000,
-        "SHIELD_DPS": 8972,
-        "EVASIVENESS": 10,
-        "SHIELD_REGEN": 2880,
-        "PIERCE_DPS": 252,
-        "ARMOR": 1530,
-        "MAX_SHIELDS": 225200,
-        "SHIELDS": 225200,
-        "AA_DPS": 15,
-        "CREW": 180000,
-        "SPEED": 20
+        "SPEED": 35,
+        "HULL": 80000,
+        "MAX_HULL": 80000,
+        "MAX_SHIELDS": 30000,
+        "HULL_DPS": 2077,
+        "EVASIVENESS": 5,
+        "CREW": 70000,
+        "PRICE": 6500,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 461,
+        "PIERCE_DPS": 50,
+        "ARMOR": 200,
+        "SHIELD_DPS": 870,
+        "SHIELDS": 30000,
+        "AA_DPS": 8,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "Ginivex": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Vulture": {
+            "AMOUNT": 16,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Resurrection Allegiance",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
+      "Name": "Core Ornament",
+      "Modifiers": []
     },
     "Libarator": {
       "Lobby_Stats": {
@@ -7837,12 +7771,12 @@
         "AA_DPS": 14,
         "STARFIGHTER_SPAWN_COOLDOWN": 35,
         "COMPLIMENT": {
-          "V-Wing": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Intercept"
-          },
           "NTB-630": {
             "AMOUNT": 1,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "V-Wing": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Intercept"
           },
           "Z-95 Headhunter": {
@@ -7886,24 +7820,24 @@
         "AA_DPS": 22,
         "STARFIGHTER_SPAWN_COOLDOWN": 25,
         "COMPLIMENT": {
-          "V-Wing": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "V-19 Torrent": {
-            "AMOUNT": 16,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "BTL-B Y-Wing": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Attack"
-          },
           "NTB-630": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
           },
           "ARC-170": {
             "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "BTL-B Y-Wing": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "V-Wing": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 16,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -8020,7 +7954,7 @@
         "HULL_DPS": 474,
         "HULL": 12000,
         "PRICE": 5000,
-        "SPAWN_COOLDOWN": 1,
+        "SPAWN_COOLDOWN": 0,
         "MAX_HULL": 12000,
         "SHIELD_DPS": 167,
         "EVASIVENESS": 50,
@@ -8034,44 +7968,42 @@
         "SPEED": 100
       },
       "Name": "Prison Barge",
-      "Modifiers": []
+      "Modifiers": [
+        "Unique"
+      ]
     },
-    "Recusant": {
+    "Bothan": {
       "Lobby_Stats": {
-        "FACTION": "Separatist",
+        "FACTION": "New Republic",
         "RARITY": "Epic",
-        "PREVIOUS": "Republic Dreadnought",
-        "ERA": 1
+        "PREVIOUS": "Mon Mothma",
+        "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 29900,
-        "MAX_HULL": 29900,
-        "MAX_SHIELDS": 15600,
-        "HULL_DPS": 1959,
+        "SPEED": 35,
+        "HULL": 120000,
+        "MAX_HULL": 120000,
+        "MAX_SHIELDS": 60000,
+        "HULL_DPS": 8276,
         "EVASIVENESS": 35,
         "CREW": 70000,
-        "PRICE": 3500,
-        "SPAWN_COOLDOWN": 1.5,
-        "SHIELD_REGEN": 278,
-        "PIERCE_DPS": 18,
-        "ARMOR": 85,
-        "SHIELD_DPS": 946,
-        "SHIELDS": 15600,
-        "AA_DPS": 9,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "PRICE": 7000,
+        "SPAWN_COOLDOWN": 2,
+        "SHIELD_REGEN": 900,
+        "PIERCE_DPS": 36,
+        "ARMOR": 504,
+        "SHIELD_DPS": 5221,
+        "SHIELDS": 60000,
+        "AA_DPS": 54,
+        "STARFIGHTER_SPAWN_COOLDOWN": 25,
         "COMPLIMENT": {
-          "Tri-Fighter": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Vulture": {
-            "AMOUNT": 8,
+          "E-Wing": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Recusant",
+      "Name": "Bothan",
       "Modifiers": []
     },
     "Realistic ISD": {
@@ -8145,12 +8077,12 @@
             "AMOUNT": 12,
             "DEFAULT_MODE": "Attack"
           },
-          "TIE/x1 Advanced": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          },
           "TIE/in Interceptor": {
             "AMOUNT": 22,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/x1 Advanced": {
+            "AMOUNT": 4,
             "DEFAULT_MODE": "Intercept"
           },
           "TIE/ca Punisher": {
@@ -8191,28 +8123,28 @@
         "AA_DPS": 73,
         "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "XG-1 Starwing": {
-            "AMOUNT": 5,
+          "Lambda": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/fn Fighter": {
-            "AMOUNT": 26,
+          "TIE/d Defender": {
+            "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
           },
           "TIE/sa Bomber": {
             "AMOUNT": 26,
             "DEFAULT_MODE": "Attack"
           },
-          "Lambda": {
-            "AMOUNT": 3,
+          "XG-1 Starwing": {
+            "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
           "TIE/in Interceptor": {
             "AMOUNT": 42,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/d Defender": {
-            "AMOUNT": 12,
+          "TIE/fn Fighter": {
+            "AMOUNT": 26,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -8335,16 +8267,16 @@
         "AA_DPS": 11,
         "STARFIGHTER_SPAWN_COOLDOWN": 25,
         "COMPLIMENT": {
-          "Kimogila": {
-            "AMOUNT": 28,
+          "Scurg H-6": {
+            "AMOUNT": 18,
             "DEFAULT_MODE": "Attack"
           },
           "Z-95 Headhunter": {
             "AMOUNT": 16,
             "DEFAULT_MODE": "Intercept"
           },
-          "Scurg H-6": {
-            "AMOUNT": 18,
+          "Kimogila": {
+            "AMOUNT": 28,
             "DEFAULT_MODE": "Attack"
           }
         }
@@ -8395,36 +8327,39 @@
         "StatScaling"
       ]
     },
-    "Santa's Sleigh": {
+    "Gozanti": {
       "Lobby_Stats": {
         "FACTION": "Empire",
-        "RARITY": "Limited",
-        "PREVIOUS": "",
+        "RARITY": "Legendary",
+        "PREVIOUS": "Cumulus Corsair",
         "ERA": 2
       },
       "Game_Stats": {
-        "SPEED": 10,
-        "HULL": 100000,
-        "MAX_HULL": 100000,
-        "MAX_SHIELDS": 40000,
-        "HULL_DPS": 0,
-        "ABILITY": "Basket Pull",
-        "EVASIVENESS": 0,
-        "CREW": 250000,
-        "PRICE": 10000,
-        "SHIELD_REGEN": 400,
+        "SPEED": 100,
+        "HULL": 2800,
+        "MAX_HULL": 2800,
+        "MAX_SHIELDS": 1250,
+        "HULL_DPS": 33,
+        "EVASIVENESS": 70,
+        "CREW": 50000,
+        "PRICE": 2000,
+        "SPAWN_COOLDOWN": 5,
+        "SHIELD_REGEN": 19,
         "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "SHIELD_DPS": 0,
-        "SHIELDS": 40000,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 40,
-        "SPAWN_COOLDOWN": 0
+        "ARMOR": 5,
+        "SHIELD_DPS": 16,
+        "SHIELDS": 1250,
+        "AA_DPS": 33,
+        "STARFIGHTER_SPAWN_COOLDOWN": 25,
+        "COMPLIMENT": {
+          "TIE/fn Fighter": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Santa's Sleigh",
-      "Modifiers": [
-        "Unique"
-      ]
+      "Name": "Gozanti",
+      "Modifiers": []
     },
     "Starkiller Base": {
       "Lobby_Stats": {
@@ -8471,7 +8406,7 @@
         "HULL_DPS": 83693,
         "EVASIVENESS": 0,
         "CREW": 500000,
-        "PRICE": 120000,
+        "PRICE": 150000,
         "SPAWN_COOLDOWN": 20,
         "SHIELD_REGEN": 3000,
         "PIERCE_DPS": 863,
@@ -8672,41 +8607,32 @@
         "Mon Cala"
       ]
     },
-    "Republic Victory II": {
+    "Crusader": {
       "Lobby_Stats": {
-        "FACTION": "Republic",
+        "FACTION": "Mando",
         "RARITY": "Epic",
-        "PREVIOUS": "Munificent",
-        "ERA": 1
+        "PREVIOUS": "Raider",
+        "ERA": 2
       },
       "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 70720,
-        "MAX_HULL": 70720,
-        "MAX_SHIELDS": 25415,
-        "HULL_DPS": 5359,
-        "EVASIVENESS": 42,
-        "CREW": 75000,
-        "PRICE": 5500,
-        "SPAWN_COOLDOWN": 1.5,
-        "SHIELD_REGEN": 389,
-        "PIERCE_DPS": 48,
-        "ARMOR": 247,
-        "SHIELD_DPS": 2296,
-        "SHIELDS": 25415,
-        "AA_DPS": 7,
-        "STARFIGHTER_SPAWN_COOLDOWN": 50,
-        "COMPLIMENT": {
-          "Z-95 Headhunter": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
+        "HULL_DPS": 783,
+        "HULL": 12000,
+        "PRICE": 2000,
+        "SPAWN_COOLDOWN": 0.5,
+        "MAX_HULL": 12000,
+        "SHIELD_DPS": 290,
+        "EVASIVENESS": 50,
+        "SHIELD_REGEN": 45,
+        "PIERCE_DPS": 10,
+        "ARMOR": 20,
+        "MAX_SHIELDS": 5000,
+        "SHIELDS": 5000,
+        "AA_DPS": 63,
+        "CREW": 35000,
+        "SPEED": 35
       },
-      "Name": "Republic Victory II",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
+      "Name": "Crusader",
+      "Modifiers": []
     },
     "MC-90": {
       "Lobby_Stats": {
@@ -8733,6 +8659,10 @@
         "AA_DPS": 54,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
+          "B-Wing": {
+            "AMOUNT": 12,
+            "DEFAULT_MODE": "Attack"
+          },
           "T-85 X-Wing": {
             "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
@@ -8740,10 +8670,6 @@
           "E-Wing": {
             "AMOUNT": 9,
             "DEFAULT_MODE": "Intercept"
-          },
-          "Y-Wing": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -9027,7 +8953,7 @@
         "CREW": 500000,
         "HULL_DPS": 45000,
         "ABILITY": "The Orange Fleet",
-        "PRICE": 80000,
+        "PRICE": 110000,
         "SHIELD_DPS": 26195,
         "MAX_HULL": 1800000,
         "EVASIVENESS": 0,
@@ -9061,7 +8987,7 @@
         "HULL_DPS": 1241,
         "EVASIVENESS": 45,
         "CREW": 30000,
-        "PRICE": 900,
+        "PRICE": 1100,
         "SPAWN_COOLDOWN": 1,
         "SHIELD_REGEN": 115,
         "PIERCE_DPS": 5,
@@ -9181,13 +9107,13 @@
             "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
           "TIE/d Defender": {
             "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -9222,13 +9148,13 @@
         "AA_DPS": 11,
         "STARFIGHTER_SPAWN_COOLDOWN": 25,
         "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Attack"
-          },
           "Grand Inquisitor": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/sa Bomber": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Attack"
           },
           "TIE/fn Fighter": {
             "AMOUNT": 22,
@@ -9397,16 +9323,16 @@
         "AA_DPS": 15,
         "STARFIGHTER_SPAWN_COOLDOWN": 35,
         "COMPLIMENT": {
-          "Lambda": {
-            "AMOUNT": 2,
+          "XG-1 Starwing": {
+            "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
           },
           "TIE/in Interceptor": {
             "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
-          "XG-1 Starwing": {
-            "AMOUNT": 1,
+          "Lambda": {
+            "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -9441,9 +9367,9 @@
         "AA_DPS": 14,
         "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "NTB-630": {
-            "AMOUNT": 6,
-            "DEFAULT_MODE": "Attack"
+          "V-Wing": {
+            "AMOUNT": 18,
+            "DEFAULT_MODE": "Intercept"
           },
           "ARC-170": {
             "AMOUNT": 12,
@@ -9457,13 +9383,40 @@
             "AMOUNT": 21,
             "DEFAULT_MODE": "Intercept"
           },
-          "V-Wing": {
-            "AMOUNT": 18,
-            "DEFAULT_MODE": "Intercept"
+          "NTB-630": {
+            "AMOUNT": 6,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
       "Name": "Excubitor",
+      "Modifiers": []
+    },
+    "Arquitens": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Common",
+        "PREVIOUS": "",
+        "ERA": 2
+      },
+      "Game_Stats": {
+        "HULL_DPS": 767,
+        "HULL": 12500,
+        "PRICE": 900,
+        "SPAWN_COOLDOWN": 0.7,
+        "MAX_HULL": 12500,
+        "SHIELD_DPS": 217,
+        "EVASIVENESS": 45,
+        "SHIELD_REGEN": 100,
+        "PIERCE_DPS": 2,
+        "ARMOR": 20,
+        "MAX_SHIELDS": 6500,
+        "SHIELDS": 6500,
+        "AA_DPS": 7,
+        "CREW": 20000,
+        "SPEED": 50
+      },
+      "Name": "Arquitens",
       "Modifiers": []
     },
     "Endurance": {
@@ -9510,11 +9463,11 @@
         "Mon Cala"
       ]
     },
-    "Shadow ISD": {
+    "Christmas ISD II": {
       "Lobby_Stats": {
         "SKIN_TO": "ISD II",
         "ERA": 2,
-        "RARITY": "Dev",
+        "RARITY": "Limited",
         "PREVIOUS": "N/A",
         "FACTION": "Empire"
       },
@@ -9550,93 +9503,51 @@
           }
         }
       },
-      "Name": "Shadow ISD",
+      "Name": "Christmas ISD II",
       "Modifiers": [
         "Star Destroyer"
       ]
     },
-    "Supremacy": {
+    "\"Jupiter's Odyssey\"": {
       "Lobby_Stats": {
-        "FACTION": "First Order",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
-        "ERA": 1
+        "FACTION": "New Republic",
+        "RARITY": "Special",
+        "PREVIOUS": "",
+        "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 10,
-        "HULL": 1500000,
-        "MAX_HULL": 1500000,
-        "MAX_SHIELDS": 750000,
-        "HULL_DPS": 0,
-        "EVASIVENESS": 0,
-        "CREW": 500000,
-        "PRICE": 200000,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 300,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "SHIELD_DPS": 0,
-        "SHIELDS": 750000,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 25,
-        "COMPLIMENT": []
+        "SPEED": 40,
+        "HULL": 180000,
+        "MAX_HULL": 180000,
+        "MAX_SHIELDS": 111400,
+        "HULL_DPS": 16350,
+        "EVASIVENESS": 30,
+        "CREW": 100000,
+        "PRICE": 17000,
+        "SPAWN_COOLDOWN": 0,
+        "SHIELD_REGEN": 2025,
+        "PIERCE_DPS": 146,
+        "ARMOR": 540,
+        "SHIELD_DPS": 8651,
+        "SHIELDS": 111400,
+        "AA_DPS": 54,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "B-Wing": {
+            "AMOUNT": 10,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "E-Wing": {
+            "AMOUNT": 6,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Supremacy",
-      "Modifiers": []
-    },
-    "CR-90": {
-      "Lobby_Stats": {
-        "FACTION": "Rebel",
-        "RARITY": "Common",
-        "PREVIOUS": "Hammerhead",
-        "ERA": 2
-      },
-      "Game_Stats": {
-        "HULL_DPS": 334,
-        "HULL": 6000,
-        "PRICE": 2000,
-        "SPAWN_COOLDOWN": 0.7,
-        "MAX_HULL": 6000,
-        "SHIELD_DPS": 143,
-        "EVASIVENESS": 120,
-        "SHIELD_REGEN": 60,
-        "PIERCE_DPS": 0,
-        "ARMOR": 13,
-        "MAX_SHIELDS": 3000,
-        "SHIELDS": 3000,
-        "AA_DPS": 178,
-        "CREW": 10000,
-        "SPEED": 100
-      },
-      "Name": "CR-90",
-      "Modifiers": []
-    },
-    "C70 Charger": {
-      "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Mythic",
-        "PREVIOUS": "Warlord",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "HULL_DPS": 221,
-        "HULL": 8000,
-        "PRICE": 1000,
-        "SPAWN_COOLDOWN": 0.7,
-        "MAX_HULL": 8000,
-        "SHIELD_DPS": 103,
-        "EVASIVENESS": 65,
-        "SHIELD_REGEN": 85,
-        "PIERCE_DPS": 2,
-        "ARMOR": 33,
-        "MAX_SHIELDS": 4200,
-        "SHIELDS": 4200,
-        "AA_DPS": 91,
-        "CREW": 15000,
-        "SPEED": 90
-      },
-      "Name": "C70 Charger",
-      "Modifiers": []
+      "Name": "\"Jupiter's Odyssey\"",
+      "Modifiers": [
+        "Hero",
+        "Unique"
+      ]
     },
     "Spector": {
       "Lobby_Stats": {
@@ -9672,32 +9583,93 @@
       "Name": "Spector",
       "Modifiers": []
     },
-    "Consular": {
+    "ISD II": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Legendary",
+        "PREVIOUS": "ISD I",
+        "ERA": 2
+      },
+      "Game_Stats": {
+        "SPEED": 35,
+        "HULL": 180000,
+        "MAX_HULL": 180000,
+        "MAX_SHIELDS": 103700,
+        "HULL_DPS": 12615,
+        "EVASIVENESS": 25,
+        "CREW": 100000,
+        "PRICE": 18500,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 1440,
+        "PIERCE_DPS": 120,
+        "ARMOR": 778,
+        "SHIELD_DPS": 6585,
+        "SHIELDS": 103700,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "TIE/sa Bomber": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/in Interceptor": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/fn Fighter": {
+            "AMOUNT": 12,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "ISD II",
+      "Modifiers": [
+        "Star Destroyer"
+      ]
+    },
+    "\"Pride of the Core\"": {
       "Lobby_Stats": {
         "FACTION": "Republic",
-        "RARITY": "Uncommon",
-        "PREVIOUS": "C70 Charger",
+        "RARITY": "Limited",
+        "PREVIOUS": "",
         "ERA": 1
       },
       "Game_Stats": {
-        "HULL_DPS": 319,
-        "HULL": 6700,
-        "PRICE": 550,
-        "SPAWN_COOLDOWN": 0.7,
-        "MAX_HULL": 6700,
-        "SHIELD_DPS": 113,
-        "EVASIVENESS": 65,
-        "SHIELD_REGEN": 30,
-        "PIERCE_DPS": 2,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 3200,
-        "SHIELDS": 3200,
-        "AA_DPS": 58,
-        "CREW": 15000,
-        "SPEED": 13
+        "SPEED": 20,
+        "HULL": 1430000,
+        "MAX_HULL": 1430000,
+        "MAX_SHIELDS": 704000,
+        "HULL_DPS": 62263,
+        "EVASIVENESS": 0,
+        "CREW": 500000,
+        "PRICE": 150000,
+        "SPAWN_COOLDOWN": 0,
+        "SHIELD_REGEN": 10710,
+        "PIERCE_DPS": 815,
+        "ARMOR": 15300,
+        "SHIELD_DPS": 24745,
+        "SHIELDS": 704000,
+        "AA_DPS": 131,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "BTL-B Y-Wing": {
+            "AMOUNT": 10,
+            "DEFAULT_MODE": "Attack"
+          },
+          "Z-95 Headhunter": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "ARC-170": {
+            "AMOUNT": 10,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Consular",
-      "Modifiers": []
+      "Name": "\"Pride of the Core\"",
+      "Modifiers": [
+        "SSD"
+      ]
     },
     "Mandator II": {
       "Lobby_Stats": {
@@ -9714,7 +9686,7 @@
         "HULL_DPS": 70323,
         "EVASIVENESS": 0,
         "CREW": 500000,
-        "PRICE": 110000,
+        "PRICE": 120000,
         "SPAWN_COOLDOWN": 20,
         "SHIELD_REGEN": 13923,
         "PIERCE_DPS": 843,
@@ -9739,6 +9711,47 @@
         }
       },
       "Name": "Mandator II",
+      "Modifiers": [
+        "SSD"
+      ]
+    },
+    "Mandator IV": {
+      "Lobby_Stats": {
+        "FACTION": "First Order",
+        "RARITY": "Special",
+        "PREVIOUS": "",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 10,
+        "HULL": 880000,
+        "MAX_HULL": 880000,
+        "MAX_SHIELDS": 400000,
+        "HULL_DPS": 21326,
+        "ABILITY": "Orbital Bombardment Particle Cannon",
+        "SPAWN_COOLDOWN": 15,
+        "EVASIVENESS": 10,
+        "CREW": 350000,
+        "PRICE": 80000,
+        "SHIELD_REGEN": 7200,
+        "PIERCE_DPS": 126,
+        "ARMOR": 2376,
+        "SHIELD_DPS": 7977,
+        "SHIELDS": 400000,
+        "AA_DPS": 326,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "TIE/fo First Order Fighter": {
+            "AMOUNT": 20,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/sf Special Forces": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Mandator IV",
       "Modifiers": [
         "SSD"
       ]
@@ -9779,155 +9792,141 @@
         "Star Destroyer"
       ]
     },
-    "Silver Coronet": {
+    "Santa's Sleigh": {
       "Lobby_Stats": {
-        "FACTION": "New Republic",
-        "RARITY": "Special",
-        "PREVIOUS": "",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "SPEED": 40,
-        "HULL": 80000,
-        "MAX_HULL": 80000,
-        "MAX_SHIELDS": 86400,
-        "HULL_DPS": 10408,
-        "SPAWN_COOLDOWN": 0,
-        "EVASIVENESS": 32,
-        "CREW": 80000,
-        "PRICE": 8500,
-        "SHIELD_DPS": 5686,
-        "SHIELD_REGEN": 500,
-        "PIERCE_DPS": 51,
-        "ARMOR": 233,
-        "PASSIVE_BUFF": "Vanguard Command",
-        "SHIELDS": 86400,
-        "AA_DPS": 29,
-        "STARFIGHTER_SPAWN_COOLDOWN": 15,
-        "COMPLIMENT": {
-          "Y-Wing": {
-            "AMOUNT": 22,
-            "DEFAULT_MODE": "Attack"
-          },
-          "X-Wing": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "A-Wing": {
-            "AMOUNT": 9,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Silver Coronet",
-      "Modifiers": [
-        "Hero",
-        "Mon Cala",
-        "Unique"
-      ]
-    },
-    "Christmas Tree Transport": {
-      "Lobby_Stats": {
-        "SKIN_TO": "Acclamator Transport",
-        "ERA": 1,
+        "FACTION": "Empire",
         "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Republic"
-      },
-      "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 34000,
-        "MAX_HULL": 34000,
-        "MAX_SHIELDS": 13600,
-        "HULL_DPS": 881,
-        "EVASIVENESS": 30,
-        "CREW": 40000,
-        "PRICE": 6000,
-        "SPAWN_COOLDOWN": 0.7,
-        "SHIELD_REGEN": 209,
-        "PIERCE_DPS": 13,
-        "ARMOR": 120,
-        "SHIELD_DPS": 216,
-        "SHIELDS": 13600,
-        "AA_DPS": 14,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "COMPLIMENT": {
-          "LAAT": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Christmas Tree Transport",
-      "Modifiers": []
-    },
-    "Mandator IV": {
-      "Lobby_Stats": {
-        "FACTION": "First Order",
-        "RARITY": "Special",
         "PREVIOUS": "",
-        "ERA": 3
+        "ERA": 2
       },
       "Game_Stats": {
         "SPEED": 10,
-        "HULL": 880000,
-        "MAX_HULL": 880000,
-        "MAX_SHIELDS": 400000,
-        "HULL_DPS": 21326,
-        "ABILITY": "Orbital Bombardment Particle Cannon",
-        "SPAWN_COOLDOWN": 15,
+        "HULL": 100000,
+        "MAX_HULL": 100000,
+        "MAX_SHIELDS": 40000,
+        "HULL_DPS": 0,
+        "ABILITY": "Basket Pull",
+        "EVASIVENESS": 0,
+        "CREW": 250000,
+        "PRICE": 10000,
+        "SHIELD_REGEN": 400,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "SHIELD_DPS": 0,
+        "SHIELDS": 40000,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 40,
+        "SPAWN_COOLDOWN": 0
+      },
+      "Name": "Santa's Sleigh",
+      "Modifiers": [
+        "Unique"
+      ]
+    },
+    "Present Bag": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Mythic",
+        "PREVIOUS": "",
+        "ERA": 2
+      },
+      "Game_Stats": {
+        "SPEED": 10,
+        "HULL": 100000,
+        "MAX_HULL": 100000,
+        "MAX_SHIELDS": 40000,
+        "HULL_DPS": 0,
+        "ABILITY": "Basket Pull",
+        "EVASIVENESS": 0,
+        "CREW": 250000,
+        "PRICE": 10000,
+        "SHIELD_REGEN": 400,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "SHIELD_DPS": 0,
+        "SHIELDS": 40000,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 40,
+        "SPAWN_COOLDOWN": 0
+      },
+      "Name": "Present Bag",
+      "Modifiers": [
+        "Unique"
+      ]
+    },
+    "Allegiance": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Mythic",
+        "PREVIOUS": "Keldabe",
+        "ERA": 2
+      },
+      "Game_Stats": {
+        "HULL_DPS": 23395,
+        "HULL": 300000,
+        "PRICE": 40000,
+        "SPAWN_COOLDOWN": 10,
+        "MAX_HULL": 300000,
+        "SHIELD_DPS": 8972,
         "EVASIVENESS": 10,
-        "CREW": 350000,
-        "PRICE": 60000,
-        "SHIELD_REGEN": 7200,
-        "PIERCE_DPS": 126,
-        "ARMOR": 2376,
-        "SHIELD_DPS": 7977,
-        "SHIELDS": 400000,
-        "AA_DPS": 326,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "SHIELD_REGEN": 2880,
+        "PIERCE_DPS": 252,
+        "ARMOR": 1530,
+        "MAX_SHIELDS": 225200,
+        "SHIELDS": 225200,
+        "AA_DPS": 15,
+        "CREW": 180000,
+        "SPEED": 20
+      },
+      "Name": "Allegiance",
+      "Modifiers": [
+        "Star Destroyer"
+      ]
+    },
+    "Easter ISD II": {
+      "Lobby_Stats": {
+        "SKIN_TO": "ISD II",
+        "ERA": 2,
+        "RARITY": "Limited",
+        "PREVIOUS": "N/A",
+        "FACTION": "Empire"
+      },
+      "Game_Stats": {
+        "SPEED": 35,
+        "HULL": 180000,
+        "MAX_HULL": 180000,
+        "MAX_SHIELDS": 103700,
+        "HULL_DPS": 12615,
+        "EVASIVENESS": 25,
+        "CREW": 100000,
+        "PRICE": 18500,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 1440,
+        "PIERCE_DPS": 120,
+        "ARMOR": 778,
+        "SHIELD_DPS": 6585,
+        "SHIELDS": 103700,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "TIE/fo First Order Fighter": {
-            "AMOUNT": 20,
+          "TIE/sa Bomber": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/in Interceptor": {
+            "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/sf Special Forces": {
-            "AMOUNT": 14,
+          "TIE/fn Fighter": {
+            "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Mandator IV",
+      "Name": "Easter ISD II",
       "Modifiers": [
-        "SSD"
+        "Star Destroyer"
       ]
-    },
-    "Diamond": {
-      "Lobby_Stats": {
-        "FACTION": "Separatist",
-        "RARITY": "Legendary",
-        "PREVIOUS": "Republic Arquitens",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "HULL_DPS": 399,
-        "HULL": 11050,
-        "PRICE": 750,
-        "SPAWN_COOLDOWN": 0.7,
-        "MAX_HULL": 11050,
-        "SHIELD_DPS": 120,
-        "EVASIVENESS": 40,
-        "SHIELD_REGEN": 51,
-        "PIERCE_DPS": 6,
-        "ARMOR": 26,
-        "MAX_SHIELDS": 4420,
-        "SHIELDS": 4420,
-        "AA_DPS": 60,
-        "CREW": 15000,
-        "SPEED": 80
-      },
-      "Name": "Diamond",
-      "Modifiers": []
     },
     "Huppla": {
       "Lobby_Stats": {
@@ -10012,32 +10011,51 @@
         "Unique"
       ]
     },
-    "item": {
+    "\"Purge\"": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Mod",
+        "FACTION": "Republic",
+        "RARITY": "Limited",
         "PREVIOUS": "N/A",
         "ERA": 1
       },
       "Game_Stats": {
-        "HULL_DPS": 0,
-        "HULL": 100,
-        "PRICE": 0,
-        "SPAWN_COOLDOWN": 1,
-        "MAX_HULL": 100,
-        "SHIELD_DPS": 0,
-        "EVASIVENESS": 0,
-        "SHIELD_REGEN": 10,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 10,
-        "SHIELDS": 10,
-        "AA_DPS": 0,
-        "CREW": 0,
-        "SPEED": 100
+        "SPEED": 35,
+        "HULL": 59500,
+        "MAX_HULL": 59500,
+        "MAX_SHIELDS": 17000,
+        "HULL_DPS": 5562,
+        "ABILITY": "SPHA-T",
+        "SPAWN_COOLDOWN": 3,
+        "EVASIVENESS": 35,
+        "CREW": 90000,
+        "PRICE": 9000,
+        "SHIELD_REGEN": 260,
+        "PIERCE_DPS": 31,
+        "ARMOR": 210,
+        "SHIELD_DPS": 2468,
+        "SHIELDS": 17000,
+        "AA_DPS": 14,
+        "STARFIGHTER_SPAWN_COOLDOWN": 25,
+        "COMPLIMENT": {
+          "BTL-B Y-Wing": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 48,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "ARC-170": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "item",
-      "Modifiers": []
+      "Name": "\"Purge\"",
+      "Modifiers": [
+        "Star Destroyer",
+        "Unique"
+      ]
     },
     "Hammerhead": {
       "Lobby_Stats": {
@@ -10066,74 +10084,50 @@
       "Name": "Hammerhead",
       "Modifiers": []
     },
-    "Valiant": {
+    "Modular (carrier)": {
       "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Legendary",
-        "PREVIOUS": "OCF Venator",
-        "ERA": 1
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 110500,
-        "MAX_HULL": 110500,
-        "MAX_SHIELDS": 66300,
-        "HULL_DPS": 7774,
-        "EVASIVENESS": 25,
-        "CREW": 120000,
-        "PRICE": 13000,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 995,
-        "PIERCE_DPS": 64,
+        "SPEED": 25,
+        "HULL": 90000,
+        "MAX_HULL": 90000,
+        "MAX_SHIELDS": 48500,
+        "HULL_DPS": 3099,
+        "EVASIVENESS": 42,
+        "CREW": 80000,
+        "PRICE": 5750,
+        "SPAWN_COOLDOWN": 1.5,
+        "SHIELD_REGEN": 800,
+        "PIERCE_DPS": 22,
         "ARMOR": 390,
-        "SHIELD_DPS": 3619,
-        "SHIELDS": 66300,
-        "AA_DPS": 11,
-        "STARFIGHTER_SPAWN_COOLDOWN": 60,
+        "SHIELD_DPS": 1736,
+        "SHIELDS": 48500,
+        "AA_DPS": 112,
+        "STARFIGHTER_SPAWN_COOLDOWN": 17,
         "COMPLIMENT": {
-          "NTB-630": {
-            "AMOUNT": 3,
+          "TIE/sa Bomber": {
+            "AMOUNT": 8,
             "DEFAULT_MODE": "Attack"
           },
-          "V-Wing": {
-            "AMOUNT": 20,
+          "TIE/fn Fighter": {
+            "AMOUNT": 25,
             "DEFAULT_MODE": "Intercept"
           },
-          "ARC-170": {
-            "AMOUNT": 6,
+          "TIE/ag Aggressor": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 1,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
-      "Name": "Valiant",
-      "Modifiers": []
-    },
-    "41st Venator": {
-      "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "CREW": 100000,
-        "HULL_DPS": 3640,
-        "HULL": 120000,
-        "PRICE": 10000,
-        "SPAWN_COOLDOWN": 0.1,
-        "MAX_HULL": 120000,
-        "SHIELD_DPS": 1213,
-        "EVASIVENESS": 0,
-        "SHIELD_REGEN": 150,
-        "PIERCE_DPS": 31,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 20000,
-        "SHIELDS": 20000,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "SPEED": 35
-      },
-      "Name": "41st Venator",
+      "Name": "Modular (carrier)",
       "Modifiers": []
     },
     "Golan M3185": {
@@ -10199,59 +10193,87 @@
       "Name": "Heavy Shipyard",
       "Modifiers": []
     },
-    "Modular (destroyer)": {
+    "Treuten Teradoc": {
       "Lobby_Stats": {
         "FACTION": "Empire",
         "RARITY": "Dev",
         "PREVIOUS": "N/A",
-        "ERA": 3
+        "ERA": 1
       },
       "Game_Stats": {
-        "CREW": 80000,
-        "HULL_DPS": 7080,
-        "HULL": 110000,
-        "PRICE": 5750,
-        "SPAWN_COOLDOWN": 1.5,
-        "MAX_HULL": 110000,
-        "SHIELD_DPS": 3812,
-        "EVASIVENESS": 42,
-        "SHIELD_REGEN": 800,
-        "PIERCE_DPS": 67,
-        "ARMOR": 459,
-        "MAX_SHIELDS": 50000,
-        "SHIELDS": 50000,
-        "AA_DPS": 23,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "SPEED": 35
+        "CREW": 130000,
+        "HULL_DPS": 0,
+        "HULL": 170000,
+        "PRICE": 15000,
+        "SHIELD_DPS": 0,
+        "MAX_HULL": 170000,
+        "EVASIVENESS": 0,
+        "SPAWN_COOLDOWN": 0,
+        "SHIELD_REGEN": 70,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "PASSIVE_BUFF": "Crimson Rush",
+        "SHIELDS": 65000,
+        "AA_DPS": 0,
+        "SPEED": 45,
+        "MAX_SHIELDS": 65000
       },
-      "Name": "Modular (destroyer)",
+      "Name": "Treuten Teradoc",
       "Modifiers": []
     },
-    "Arquitens": {
+    "41st Venator": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Common",
-        "PREVIOUS": "",
-        "ERA": 2
+        "FACTION": "Republic",
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 1
       },
       "Game_Stats": {
-        "HULL_DPS": 767,
-        "HULL": 12500,
-        "PRICE": 900,
-        "SPAWN_COOLDOWN": 0.7,
-        "MAX_HULL": 12500,
-        "SHIELD_DPS": 217,
-        "EVASIVENESS": 45,
-        "SHIELD_REGEN": 100,
-        "PIERCE_DPS": 2,
-        "ARMOR": 20,
-        "MAX_SHIELDS": 6500,
-        "SHIELDS": 6500,
-        "AA_DPS": 7,
-        "CREW": 20000,
-        "SPEED": 50
+        "CREW": 100000,
+        "HULL_DPS": 3640,
+        "HULL": 120000,
+        "PRICE": 10000,
+        "SPAWN_COOLDOWN": 0.1,
+        "MAX_HULL": 120000,
+        "SHIELD_DPS": 1213,
+        "EVASIVENESS": 0,
+        "SHIELD_REGEN": 150,
+        "PIERCE_DPS": 31,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 20000,
+        "SHIELDS": 20000,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "SPEED": 35
       },
-      "Name": "Arquitens",
+      "Name": "41st Venator",
+      "Modifiers": []
+    },
+    "Kapec Fleet": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 0,
+        "HULL": 100000,
+        "PRICE": 10000,
+        "SPAWN_COOLDOWN": 10,
+        "MAX_HULL": 100000,
+        "SHIELD_DPS": 0,
+        "EVASIVENESS": 0,
+        "SHIELD_REGEN": 0,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 70000,
+        "SHIELDS": 70000,
+        "AA_DPS": 0,
+        "CREW": 500000,
+        "SPEED": 0
+      },
+      "Name": "Kapec Fleet",
       "Modifiers": []
     },
     "OCF Venator": {
@@ -10332,33 +10354,31 @@
       "Name": "Flare",
       "Modifiers": []
     },
-    "SC Prototype": {
+    "Fantail": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
+        "FACTION": "Separatist",
+        "RARITY": "Uncommon",
+        "PREVIOUS": "Rapier",
         "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 550000,
-        "MAX_HULL": 550000,
-        "MAX_SHIELDS": 350000,
-        "HULL_DPS": 0,
-        "ABILITY": "Cloak",
-        "EVASIVENESS": 0,
-        "CREW": 450000,
-        "PRICE": 125000,
-        "SHIELD_REGEN": 1000,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "SHIELD_DPS": 0,
-        "SHIELDS": 350000,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 60,
-        "SPAWN_COOLDOWN": 5
+        "HULL_DPS": 1780,
+        "HULL": 35360,
+        "PRICE": 1700,
+        "SPAWN_COOLDOWN": 1.5,
+        "MAX_HULL": 35360,
+        "SHIELD_DPS": 677,
+        "EVASIVENESS": "50",
+        "SHIELD_REGEN": 237,
+        "PIERCE_DPS": 13,
+        "ARMOR": 111,
+        "MAX_SHIELDS": 15470,
+        "SHIELDS": 15470,
+        "AA_DPS": 6,
+        "CREW": 60000,
+        "SPEED": 75
       },
-      "Name": "SC Prototype",
+      "Name": "Fantail",
       "Modifiers": []
     },
     "Dauntless": {
@@ -10403,56 +10423,51 @@
       "Name": "Dauntless",
       "Modifiers": []
     },
-    "Venator": {
+    "Silver Coronet": {
       "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Legendary",
-        "PREVIOUS": "Providence",
+        "FACTION": "New Republic",
+        "RARITY": "Special",
+        "PREVIOUS": "",
         "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 77350,
-        "MAX_HULL": 77350,
-        "MAX_SHIELDS": 22100,
-        "HULL_DPS": 4226,
-        "EVASIVENESS": 35,
-        "CREW": 100000,
+        "SPEED": 40,
+        "HULL": 80000,
+        "MAX_HULL": 80000,
+        "MAX_SHIELDS": 86400,
+        "HULL_DPS": 10408,
+        "SPAWN_COOLDOWN": 0,
+        "EVASIVENESS": 32,
+        "CREW": 80000,
         "PRICE": 8500,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 338,
-        "PIERCE_DPS": 36,
-        "ARMOR": 221,
-        "SHIELD_DPS": 1924,
-        "SHIELDS": 22100,
-        "AA_DPS": 22,
-        "STARFIGHTER_SPAWN_COOLDOWN": 25,
+        "SHIELD_DPS": 5686,
+        "SHIELD_REGEN": 500,
+        "PIERCE_DPS": 51,
+        "ARMOR": 233,
+        "PASSIVE_BUFF": "Vanguard Command",
+        "SHIELDS": 86400,
+        "AA_DPS": 29,
+        "STARFIGHTER_SPAWN_COOLDOWN": 15,
         "COMPLIMENT": {
-          "NTB-630": {
-            "AMOUNT": 1,
+          "A-Wing": {
+            "AMOUNT": 9,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "X-Wing": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Y-Wing": {
+            "AMOUNT": 22,
             "DEFAULT_MODE": "Attack"
-          },
-          "ARC-170": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "BTL-B Y-Wing": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Attack"
-          },
-          "V-Wing": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "V-19 Torrent": {
-            "AMOUNT": 16,
-            "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Venator",
+      "Name": "Silver Coronet",
       "Modifiers": [
-        "Star Destroyer"
+        "Hero",
+        "Mon Cala",
+        "Unique"
       ]
     },
     "Strike (interdictor)": {
@@ -10534,68 +10549,70 @@
         "Star Destroyer"
       ]
     },
-    "Treuten Teradoc": {
+    "\"Final Axiom\"": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
+        "FACTION": "Separatist",
+        "RARITY": "Special",
+        "PREVIOUS": "",
         "ERA": 1
       },
       "Game_Stats": {
-        "CREW": 130000,
-        "HULL_DPS": 0,
-        "HULL": 170000,
-        "PRICE": 15000,
-        "SHIELD_DPS": 0,
-        "MAX_HULL": 170000,
-        "EVASIVENESS": 0,
+        "SPEED": 55,
+        "HULL": 30000,
+        "MAX_HULL": 30000,
+        "MAX_SHIELDS": 15600,
+        "HULL_DPS": 2479,
+        "EVASIVENESS": 35,
+        "CREW": 70000,
+        "PRICE": 3000,
         "SPAWN_COOLDOWN": 0,
-        "SHIELD_REGEN": 70,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "PASSIVE_BUFF": "Crimson Rush",
-        "SHIELDS": 65000,
-        "AA_DPS": 0,
-        "SPEED": 45,
-        "MAX_SHIELDS": 65000
-      },
-      "Name": "Treuten Teradoc",
-      "Modifiers": []
-    },
-    "Procursator": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Epic",
-        "PREVIOUS": "Victory II",
-        "ERA": 2
-      },
-      "Game_Stats": {
-        "SPEED": 40,
-        "HULL": 84000,
-        "MAX_HULL": 84000,
-        "MAX_SHIELDS": 39800,
-        "HULL_DPS": 7607,
-        "EVASIVENESS": 30,
-        "CREW": 90000,
-        "PRICE": 9000,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 455,
-        "PIERCE_DPS": 78,
-        "ARMOR": 277,
-        "SHIELD_DPS": 2353,
-        "SHIELDS": 39800,
-        "AA_DPS": 15,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "SHIELD_REGEN": 126,
+        "PIERCE_DPS": 32,
+        "ARMOR": 70,
+        "SHIELD_DPS": 1139,
+        "SHIELDS": 15600,
+        "AA_DPS": 9,
+        "STARFIGHTER_SPAWN_COOLDOWN": 40,
         "COMPLIMENT": {
-          "TIE/fn Fighter": {
+          "Hyena": {
             "AMOUNT": 10,
-            "DEFAULT_MODE": "Intercept"
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
-      "Name": "Procursator",
+      "Name": "\"Final Axiom\"",
       "Modifiers": [
-        "Star Destroyer"
+        "Hero",
+        "Unique"
+      ]
+    },
+    "Tarrada": {
+      "Lobby_Stats": {
+        "FACTION": "Hutt",
+        "RARITY": "Common",
+        "PREVIOUS": "Republic Arquitens",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 907,
+        "HULL": 10000,
+        "PRICE": 1000,
+        "SPAWN_COOLDOWN": 2,
+        "MAX_HULL": 10000,
+        "SHIELD_DPS": 366,
+        "EVASIVENESS": 40,
+        "SHIELD_REGEN": 47,
+        "PIERCE_DPS": 10,
+        "ARMOR": 20,
+        "MAX_SHIELDS": 5000,
+        "SHIELDS": 5000,
+        "AA_DPS": 4,
+        "CREW": 40000,
+        "SPEED": 50
+      },
+      "Name": "Tarrada",
+      "Modifiers": [
+        "Sails"
       ]
     },
     "Donut": {
@@ -10624,13 +10641,13 @@
         "AA_DPS": 24,
         "STARFIGHTER_SPAWN_COOLDOWN": 10,
         "COMPLIMENT": {
-          "Tri-Fighter": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          },
           "HMP": {
             "AMOUNT": 5,
             "DEFAULT_MODE": "Attack"
+          },
+          "Tri-Fighter": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
           },
           "Belbullab-22": {
             "AMOUNT": 8,
@@ -10679,13 +10696,13 @@
         "AA_DPS": 11,
         "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Attack"
-          },
           "Darth Vader": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/sa Bomber": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Attack"
           },
           "TIE/fn Fighter": {
             "AMOUNT": 15,
@@ -10699,39 +10716,33 @@
         "Unique"
       ]
     },
-    "Jack o' zanti": {
+    "SC Prototype": {
       "Lobby_Stats": {
-        "SKIN_TO": "Gozanti",
-        "ERA": 2,
-        "RARITY": "Limited",
+        "FACTION": "Empire",
+        "RARITY": "Dev",
         "PREVIOUS": "N/A",
-        "FACTION": "Empire"
+        "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 100,
-        "HULL": 2800,
-        "MAX_HULL": 2800,
-        "MAX_SHIELDS": 1250,
-        "HULL_DPS": 33,
-        "EVASIVENESS": 70,
-        "CREW": 50000,
-        "PRICE": 2000,
-        "SPAWN_COOLDOWN": 5,
-        "SHIELD_REGEN": 19,
+        "SPEED": 50,
+        "HULL": 550000,
+        "MAX_HULL": 550000,
+        "MAX_SHIELDS": 350000,
+        "HULL_DPS": 0,
+        "ABILITY": "Cloak",
+        "EVASIVENESS": 0,
+        "CREW": 450000,
+        "PRICE": 125000,
+        "SHIELD_REGEN": 1000,
         "PIERCE_DPS": 0,
         "ARMOR": 0,
-        "SHIELD_DPS": 16,
-        "SHIELDS": 1250,
-        "AA_DPS": 33,
-        "STARFIGHTER_SPAWN_COOLDOWN": 25,
-        "COMPLIMENT": {
-          "V-19 Torrent": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
+        "SHIELD_DPS": 0,
+        "SHIELDS": 350000,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 60,
+        "SPAWN_COOLDOWN": 5
       },
-      "Name": "Jack o' zanti",
+      "Name": "SC Prototype",
       "Modifiers": []
     },
     "Fortressa": {
@@ -10763,8 +10774,8 @@
             "AMOUNT": 5,
             "DEFAULT_MODE": "Attack"
           },
-          "T-65 X-Wing": {
-            "AMOUNT": 28,
+          "ARC-170": {
+            "AMOUNT": 8,
             "DEFAULT_MODE": "Intercept"
           },
           "B-Wing": {
@@ -10775,13 +10786,13 @@
             "AMOUNT": 8,
             "DEFAULT_MODE": "Intercept"
           },
-          "ARC-170": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Y-Wing": {
             "AMOUNT": 12,
             "DEFAULT_MODE": "Attack"
+          },
+          "T-65 X-Wing": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
           }
         }
       },
@@ -10791,148 +10802,125 @@
         "Unique"
       ]
     },
-    "HIjacked Munificent": {
+    "C70 Charger": {
       "Lobby_Stats": {
-        "SKIN_TO": "Munificent",
-        "ERA": 1,
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Mando"
+        "FACTION": "Republic",
+        "RARITY": "Mythic",
+        "PREVIOUS": "Warlord",
+        "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 35360,
-        "MAX_HULL": 35360,
-        "MAX_SHIELDS": 13260,
-        "HULL_DPS": 2471,
-        "EVASIVENESS": "37",
-        "CREW": 35000,
-        "PRICE": 2600,
-        "SPAWN_COOLDOWN": 1,
-        "SHIELD_REGEN": 265,
-        "PIERCE_DPS": 20,
-        "ARMOR": 78,
-        "SHIELD_DPS": 1016,
-        "SHIELDS": 13260,
+        "HULL_DPS": 221,
+        "HULL": 8000,
+        "PRICE": 1000,
+        "SPAWN_COOLDOWN": 0.7,
+        "MAX_HULL": 8000,
+        "SHIELD_DPS": 103,
+        "EVASIVENESS": 65,
+        "SHIELD_REGEN": 85,
+        "PIERCE_DPS": 2,
+        "ARMOR": 33,
+        "MAX_SHIELDS": 4200,
+        "SHIELDS": 4200,
+        "AA_DPS": 91,
+        "CREW": 15000,
+        "SPEED": 90
+      },
+      "Name": "C70 Charger",
+      "Modifiers": []
+    },
+    "Bulwark MKI": {
+      "Lobby_Stats": {
+        "FACTION": "Separatist",
+        "RARITY": "Rare",
+        "PREVIOUS": "Core Ship",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 35,
+        "HULL": 93600,
+        "MAX_HULL": 93600,
+        "MAX_SHIELDS": 26000,
+        "HULL_DPS": 3160,
+        "ABILITY": "Hardened Armor",
+        "SPAWN_COOLDOWN": 3.5,
+        "EVASIVENESS": "20",
+        "CREW": 70000,
+        "PRICE": 5000,
+        "SHIELD_REGEN": 306,
+        "PIERCE_DPS": 32,
+        "ARMOR": 384,
+        "SHIELD_DPS": 1152,
+        "SHIELDS": 26000,
         "AA_DPS": 12,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "Hyena": {
+          "Belbullab-22": {
             "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           },
-          "Vulture": {
-            "AMOUNT": 10,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "HIjacked Munificent",
-      "Modifiers": []
-    },
-    "\"Independence\"": {
-      "Lobby_Stats": {
-        "SKIN_TO": "Praetor MKII",
-        "ERA": 2,
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Empire"
-      },
-      "Game_Stats": {
-        "SPEED": 7,
-        "HULL": 2016000,
-        "MAX_HULL": 2016000,
-        "MAX_SHIELDS": 720000,
-        "HULL_DPS": 36886,
-        "EVASIVENESS": 0,
-        "CREW": 350000,
-        "PRICE": 90000,
-        "SPAWN_COOLDOWN": 12,
-        "SHIELD_REGEN": 1000,
-        "PIERCE_DPS": 502,
-        "ARMOR": 20160,
-        "SHIELD_DPS": 14205,
-        "SHIELDS": 720000,
-        "AA_DPS": 156,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 5,
+          "Hyena": {
+            "AMOUNT": 6,
             "DEFAULT_MODE": "Attack"
-          },
-          "TIE/fn Fighter": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "\"Independence\"",
+      "Name": "Bulwark MKI",
       "Modifiers": []
     },
-    "Gozanti": {
+    "Michael's Wrath": {
       "Lobby_Stats": {
         "FACTION": "Empire",
-        "RARITY": "Legendary",
-        "PREVIOUS": "Cumulus Corsair",
-        "ERA": 2
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 100,
-        "HULL": 2800,
-        "MAX_HULL": 2800,
-        "MAX_SHIELDS": 1250,
-        "HULL_DPS": 33,
-        "EVASIVENESS": 70,
-        "CREW": 50000,
-        "PRICE": 2000,
-        "SPAWN_COOLDOWN": 5,
-        "SHIELD_REGEN": 19,
-        "PIERCE_DPS": 0,
-        "ARMOR": 5,
-        "SHIELD_DPS": 16,
-        "SHIELDS": 1250,
-        "AA_DPS": 33,
-        "STARFIGHTER_SPAWN_COOLDOWN": 25,
-        "COMPLIMENT": {
-          "TIE/fn Fighter": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Gozanti",
-      "Modifiers": []
-    },
-    "Present Bag": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Mythic",
-        "PREVIOUS": "",
-        "ERA": 2
-      },
-      "Game_Stats": {
-        "SPEED": 10,
-        "HULL": 100000,
-        "MAX_HULL": 100000,
-        "MAX_SHIELDS": 40000,
         "HULL_DPS": 0,
-        "ABILITY": "Basket Pull",
+        "HULL": 250000,
+        "PRICE": 100000,
+        "SPAWN_COOLDOWN": 10,
+        "MAX_HULL": 250000,
+        "SHIELD_DPS": 0,
         "EVASIVENESS": 0,
-        "CREW": 250000,
-        "PRICE": 10000,
-        "SHIELD_REGEN": 400,
+        "SHIELD_REGEN": 100,
         "PIERCE_DPS": 0,
         "ARMOR": 0,
-        "SHIELD_DPS": 0,
-        "SHIELDS": 40000,
+        "MAX_SHIELDS": 120000,
+        "SHIELDS": 120000,
         "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 40,
-        "SPAWN_COOLDOWN": 0
+        "CREW": 165000,
+        "SPEED": 20
       },
-      "Name": "Present Bag",
-      "Modifiers": [
-        "Unique"
-      ]
+      "Name": "Michael's Wrath",
+      "Modifiers": []
+    },
+    "Diamond": {
+      "Lobby_Stats": {
+        "FACTION": "Separatist",
+        "RARITY": "Legendary",
+        "PREVIOUS": "Republic Arquitens",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 399,
+        "HULL": 11050,
+        "PRICE": 750,
+        "SPAWN_COOLDOWN": 0.7,
+        "MAX_HULL": 11050,
+        "SHIELD_DPS": 120,
+        "EVASIVENESS": 40,
+        "SHIELD_REGEN": 51,
+        "PIERCE_DPS": 6,
+        "ARMOR": 26,
+        "MAX_SHIELDS": 4420,
+        "SHIELDS": 4420,
+        "AA_DPS": 60,
+        "CREW": 15000,
+        "SPEED": 80
+      },
+      "Name": "Diamond",
+      "Modifiers": []
     },
     "Acclamator I": {
       "Lobby_Stats": {
@@ -10959,12 +10947,12 @@
         "AA_DPS": 14,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "V-19 Torrent": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          },
           "LAAT": {
             "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 8,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -11007,40 +10995,49 @@
       "Name": "Snowzanti",
       "Modifiers": []
     },
-    "\"Final Axiom\"": {
+    "\"Anakin Solo\"": {
       "Lobby_Stats": {
-        "FACTION": "Separatist",
-        "RARITY": "Special",
+        "FACTION": "Galactic Alliance",
+        "RARITY": "Limited",
         "PREVIOUS": "",
         "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 55,
-        "HULL": 30000,
-        "MAX_HULL": 30000,
-        "MAX_SHIELDS": 15600,
-        "HULL_DPS": 2479,
-        "EVASIVENESS": 35,
-        "CREW": 70000,
-        "PRICE": 3000,
+        "SPEED": 35,
+        "HULL": 190000,
+        "MAX_HULL": 190000,
+        "MAX_SHIELDS": 113700,
+        "HULL_DPS": 13427,
+        "EVASIVENESS": 25,
+        "CREW": 100000,
+        "PRICE": 20000,
         "SPAWN_COOLDOWN": 0,
-        "SHIELD_REGEN": 126,
-        "PIERCE_DPS": 32,
-        "ARMOR": 70,
-        "SHIELD_DPS": 1139,
-        "SHIELDS": 15600,
-        "AA_DPS": 9,
-        "STARFIGHTER_SPAWN_COOLDOWN": 40,
+        "SHIELD_REGEN": 1440,
+        "PIERCE_DPS": 157,
+        "ARMOR": 778,
+        "SHIELD_DPS": 5965,
+        "SHIELDS": 113700,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "Hyena": {
-            "AMOUNT": 10,
+          "E-Wing": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "T-85 X-Wing": {
+            "AMOUNT": 12,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "K-Wing": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Attack"
           }
         }
       },
-      "Name": "\"Final Axiom\"",
+      "Name": "\"Anakin Solo\"",
       "Modifiers": [
         "Hero",
+        "Star Destroyer",
         "Unique"
       ]
     },
@@ -11076,121 +11073,129 @@
         }
       },
       "Name": "Bothanator",
-      "Modifiers": [
-        "Unique"
-      ]
+      "Modifiers": []
     },
-    "Core Ornament": {
+    "Cozy Munificent": {
       "Lobby_Stats": {
-        "SKIN_TO": "Core Ship",
+        "SKIN_TO": "Munificent",
         "ERA": 1,
         "RARITY": "Rare",
         "PREVIOUS": "N/A",
         "FACTION": "Separatist"
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 80000,
-        "MAX_HULL": 80000,
-        "MAX_SHIELDS": 30000,
-        "HULL_DPS": 2077,
-        "EVASIVENESS": 5,
-        "CREW": 70000,
-        "PRICE": 6500,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 461,
-        "PIERCE_DPS": 50,
-        "ARMOR": 200,
-        "SHIELD_DPS": 870,
-        "SHIELDS": 30000,
-        "AA_DPS": 8,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "SPEED": 50,
+        "HULL": 35360,
+        "MAX_HULL": 35360,
+        "MAX_SHIELDS": 13260,
+        "HULL_DPS": 2471,
+        "EVASIVENESS": "37",
+        "CREW": 35000,
+        "PRICE": 2600,
+        "SPAWN_COOLDOWN": 1,
+        "SHIELD_REGEN": 265,
+        "PIERCE_DPS": 20,
+        "ARMOR": 78,
+        "SHIELD_DPS": 1016,
+        "SHIELDS": 13260,
+        "AA_DPS": 12,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "Ginivex": {
-            "AMOUNT": 3,
+          "Vulture": {
+            "AMOUNT": 10,
             "DEFAULT_MODE": "Intercept"
           },
-          "Vulture": {
-            "AMOUNT": 16,
+          "Hyena": {
+            "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Core Ornament",
+      "Name": "Cozy Munificent",
       "Modifiers": []
     },
-    "Nebula": {
+    "501st Acclamator II": {
       "Lobby_Stats": {
-        "FACTION": "New Republic",
-        "RARITY": "Mythic",
-        "PREVIOUS": "Republic Class",
+        "SKIN_TO": "Acclamator I",
+        "ERA": 1,
+        "RARITY": "Limited",
+        "PREVIOUS": "N/A",
+        "FACTION": "Republic"
+      },
+      "Game_Stats": {
+        "SPEED": 50,
+        "HULL": 34000,
+        "MAX_HULL": 34000,
+        "MAX_SHIELDS": 13600,
+        "HULL_DPS": 1834,
+        "EVASIVENESS": 50,
+        "CREW": 40000,
+        "PRICE": 2200,
+        "SPAWN_COOLDOWN": 0.7,
+        "SHIELD_REGEN": 209,
+        "PIERCE_DPS": 15,
+        "ARMOR": 145,
+        "SHIELD_DPS": 751,
+        "SHIELDS": 13600,
+        "AA_DPS": 14,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "LAAT": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "V-19 Torrent": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "501st Acclamator II",
+      "Modifiers": []
+    },
+    "\"Night Hammer\"": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "",
         "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 40,
-        "HULL": 180000,
-        "MAX_HULL": 180000,
-        "MAX_SHIELDS": 111400,
-        "HULL_DPS": 16350,
-        "EVASIVENESS": 30,
-        "CREW": 100000,
-        "PRICE": 17000,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 2025,
-        "PIERCE_DPS": 146,
-        "ARMOR": 540,
-        "SHIELD_DPS": 7557,
-        "SHIELDS": 111400,
-        "AA_DPS": 54,
+        "SPEED": 6,
+        "HULL": 3000000,
+        "MAX_HULL": 3000000,
+        "MAX_SHIELDS": 1500000,
+        "HULL_DPS": 115455,
+        "EVASIVENESS": 10,
+        "CREW": 500000,
+        "PRICE": 120000,
+        "SPAWN_COOLDOWN": 25,
+        "SHIELD_REGEN": 22500,
+        "PIERCE_DPS": 1384,
+        "ARMOR": 30000,
+        "SHIELD_DPS": 54977,
+        "SHIELDS": 1500000,
+        "AA_DPS": 612,
         "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "E-Wing": {
-            "AMOUNT": 3,
+          "TIE/av Avenger": {
+            "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           },
-          "T-85 X-Wing": {
-            "AMOUNT": 9,
+          "TIE/d Defender": {
+            "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
-      "Name": "Nebula",
-      "Modifiers": []
-    },
-    "Candy Cane Nebulon B": {
-      "Lobby_Stats": {
-        "SKIN_TO": "Nebulon B",
-        "ERA": 2,
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Rebel"
-      },
-      "Game_Stats": {
-        "SPEED": 55,
-        "HULL": 11500,
-        "MAX_HULL": 11500,
-        "MAX_SHIELDS": 6500,
-        "HULL_DPS": 989,
-        "EVASIVENESS": 45,
-        "CREW": 30000,
-        "PRICE": 850,
-        "SPAWN_COOLDOWN": 1,
-        "SHIELD_REGEN": 100,
-        "PIERCE_DPS": 3,
-        "ARMOR": 39,
-        "SHIELD_DPS": 331,
-        "SHIELDS": 6500,
-        "AA_DPS": 15,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "ARC-170": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Candy Cane Nebulon B",
-      "Modifiers": []
+      "Name": "\"Night Hammer\"",
+      "Modifiers": [
+        "SSD"
+      ]
     },
     "Interdictor 418": {
       "Lobby_Stats": {
@@ -11218,102 +11223,6 @@
         "HULL": 22100
       },
       "Name": "Interdictor 418",
-      "Modifiers": []
-    },
-    "Michael's Wrath": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "N/A",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "HULL_DPS": 0,
-        "HULL": 250000,
-        "PRICE": 100000,
-        "SPAWN_COOLDOWN": 10,
-        "MAX_HULL": 250000,
-        "SHIELD_DPS": 0,
-        "EVASIVENESS": 0,
-        "SHIELD_REGEN": 100,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 120000,
-        "SHIELDS": 120000,
-        "AA_DPS": 0,
-        "CREW": 165000,
-        "SPEED": 20
-      },
-      "Name": "Michael's Wrath",
-      "Modifiers": []
-    },
-    "Providence": {
-      "Lobby_Stats": {
-        "FACTION": "Separatist",
-        "RARITY": "Epic",
-        "PREVIOUS": "Captor",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 66300,
-        "MAX_HULL": 66300,
-        "MAX_SHIELDS": 26520,
-        "HULL_DPS": 5100,
-        "EVASIVENESS": 30,
-        "CREW": 80000,
-        "PRICE": 8000,
-        "SPAWN_COOLDOWN": 3.5,
-        "SHIELD_REGEN": 530,
-        "PIERCE_DPS": 25,
-        "ARMOR": 208,
-        "SHIELD_DPS": 2579,
-        "SHIELDS": 26520,
-        "AA_DPS": 24,
-        "STARFIGHTER_SPAWN_COOLDOWN": 15,
-        "COMPLIMENT": {
-          "Tri-Fighter": {
-            "AMOUNT": 6,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Vulture": {
-            "AMOUNT": 24,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Hyena": {
-            "AMOUNT": 16,
-            "DEFAULT_MODE": "Attack"
-          }
-        }
-      },
-      "Name": "Providence",
-      "Modifiers": []
-    },
-    "Fantail": {
-      "Lobby_Stats": {
-        "FACTION": "Separatist",
-        "RARITY": "Uncommon",
-        "PREVIOUS": "Rapier",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "HULL_DPS": 1780,
-        "HULL": 35360,
-        "PRICE": 1700,
-        "SPAWN_COOLDOWN": 1.5,
-        "MAX_HULL": 35360,
-        "SHIELD_DPS": 677,
-        "EVASIVENESS": "50",
-        "SHIELD_REGEN": 237,
-        "PIERCE_DPS": 13,
-        "ARMOR": 111,
-        "MAX_SHIELDS": 15470,
-        "SHIELDS": 15470,
-        "AA_DPS": 6,
-        "CREW": 60000,
-        "SPEED": 75
-      },
-      "Name": "Fantail",
       "Modifiers": []
     },
     "Secutor": {
@@ -11368,32 +11277,156 @@
         "Star Destroyer"
       ]
     },
-    "Crusader": {
+    "Providence": {
       "Lobby_Stats": {
-        "FACTION": "Mando",
+        "FACTION": "Separatist",
         "RARITY": "Epic",
-        "PREVIOUS": "Raider",
-        "ERA": 2
+        "PREVIOUS": "Captor",
+        "ERA": 1
       },
       "Game_Stats": {
-        "HULL_DPS": 783,
-        "HULL": 12000,
-        "PRICE": 2000,
-        "SPAWN_COOLDOWN": 0.5,
-        "MAX_HULL": 12000,
-        "SHIELD_DPS": 290,
-        "EVASIVENESS": 50,
-        "SHIELD_REGEN": 45,
-        "PIERCE_DPS": 10,
-        "ARMOR": 20,
-        "MAX_SHIELDS": 5000,
-        "SHIELDS": 5000,
-        "AA_DPS": 63,
-        "CREW": 35000,
-        "SPEED": 35
+        "SPEED": 35,
+        "HULL": 66300,
+        "MAX_HULL": 66300,
+        "MAX_SHIELDS": 26520,
+        "HULL_DPS": 5100,
+        "EVASIVENESS": 30,
+        "CREW": 80000,
+        "PRICE": 8000,
+        "SPAWN_COOLDOWN": 3.5,
+        "SHIELD_REGEN": 530,
+        "PIERCE_DPS": 25,
+        "ARMOR": 208,
+        "SHIELD_DPS": 2579,
+        "SHIELDS": 26520,
+        "AA_DPS": 24,
+        "STARFIGHTER_SPAWN_COOLDOWN": 15,
+        "COMPLIMENT": {
+          "Tri-Fighter": {
+            "AMOUNT": 6,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Vulture": {
+            "AMOUNT": 24,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Hyena": {
+            "AMOUNT": 16,
+            "DEFAULT_MODE": "Attack"
+          }
+        }
       },
-      "Name": "Crusader",
+      "Name": "Providence",
       "Modifiers": []
+    },
+    "Republic Victory II": {
+      "Lobby_Stats": {
+        "FACTION": "Republic",
+        "RARITY": "Epic",
+        "PREVIOUS": "Munificent",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 50,
+        "HULL": 70720,
+        "MAX_HULL": 70720,
+        "MAX_SHIELDS": 25415,
+        "HULL_DPS": 5359,
+        "EVASIVENESS": 42,
+        "CREW": 75000,
+        "PRICE": 5500,
+        "SPAWN_COOLDOWN": 1.5,
+        "SHIELD_REGEN": 389,
+        "PIERCE_DPS": 48,
+        "ARMOR": 247,
+        "SHIELD_DPS": 2296,
+        "SHIELDS": 25415,
+        "AA_DPS": 7,
+        "STARFIGHTER_SPAWN_COOLDOWN": 50,
+        "COMPLIMENT": {
+          "Z-95 Headhunter": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Republic Victory II",
+      "Modifiers": [
+        "Star Destroyer"
+      ]
+    },
+    "Supremacy": {
+      "Lobby_Stats": {
+        "FACTION": "First Order",
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 10,
+        "HULL": 1500000,
+        "MAX_HULL": 1500000,
+        "MAX_SHIELDS": 750000,
+        "HULL_DPS": 0,
+        "EVASIVENESS": 0,
+        "CREW": 500000,
+        "PRICE": 200000,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 300,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "SHIELD_DPS": 0,
+        "SHIELDS": 750000,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 25,
+        "COMPLIMENT": []
+      },
+      "Name": "Supremacy",
+      "Modifiers": []
+    },
+    "\"Javelin\"": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 6,
+        "HULL": 2700000,
+        "MAX_HULL": 2700000,
+        "MAX_SHIELDS": 1260000,
+        "HULL_DPS": 93787,
+        "EVASIVENESS": 0,
+        "CREW": 500000,
+        "PRICE": 120000,
+        "SPAWN_COOLDOWN": 25,
+        "SHIELD_REGEN": 15120,
+        "PIERCE_DPS": 1120,
+        "ARMOR": 27000,
+        "SHIELD_DPS": 48054,
+        "SHIELDS": 1260000,
+        "AA_DPS": 391,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "TIE/sa Bomber": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/x1 Advanced": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/in Interceptor": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "\"Javelin\"",
+      "Modifiers": [
+        "SSD"
+      ]
     },
     "Daedalus": {
       "Lobby_Stats": {
@@ -11452,112 +11485,6 @@
       "Name": "Plot Armor Nebulon B",
       "Modifiers": []
     },
-    "Annihilator": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 10,
-        "HULL": 4000000,
-        "MAX_HULL": 4000000,
-        "MAX_SHIELDS": 1800000,
-        "HULL_DPS": 125378,
-        "EVASIVENESS": 5,
-        "CREW": 500000,
-        "PRICE": 250000,
-        "SPAWN_COOLDOWN": 25,
-        "SHIELD_REGEN": 25000,
-        "PIERCE_DPS": 1510,
-        "ARMOR": 35000,
-        "SHIELD_DPS": 64805,
-        "SHIELDS": 1800000,
-        "AA_DPS": 489,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "Grand Inquisitor": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/av Avenger": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
-          "VT-49 Decimator": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/in Interceptor": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/d Defender": {
-            "AMOUNT": 32,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Annihilator",
-      "Modifiers": [
-        "SSD"
-      ]
-    },
-    "\"Home One\"": {
-      "Lobby_Stats": {
-        "FACTION": "Rebel",
-        "RARITY": "Special",
-        "PREVIOUS": "",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "SPEED": 30,
-        "HULL": 300000,
-        "MAX_HULL": 300000,
-        "MAX_SHIELDS": 400000,
-        "HULL_DPS": 17495,
-        "SPAWN_COOLDOWN": 0,
-        "EVASIVENESS": 10,
-        "CREW": 230000,
-        "PRICE": 52000,
-        "SHIELD_DPS": 4780,
-        "SHIELD_REGEN": 2000,
-        "PIERCE_DPS": 119,
-        "ARMOR": 2160,
-        "PASSIVE_BUFF": "Exodus Fleet",
-        "SHIELDS": 400000,
-        "AA_DPS": 14,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "B-Wing": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
-          "Luke Skywalker": {
-            "AMOUNT": 1,
-            "DEFAULT_MODE": "Interceptor"
-          },
-          "A-Wing": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "T-65 X-Wing": {
-            "AMOUNT": 22,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "\"Home One\"",
-      "Modifiers": [
-        "Mon Cala",
-        "Unique"
-      ]
-    },
     "Bellator": {
       "Lobby_Stats": {
         "FACTION": "Empire",
@@ -11606,6 +11533,83 @@
         "SSD"
       ]
     },
+    "\"Home One\"": {
+      "Lobby_Stats": {
+        "FACTION": "Rebel",
+        "RARITY": "Special",
+        "PREVIOUS": "",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 30,
+        "HULL": 300000,
+        "MAX_HULL": 300000,
+        "MAX_SHIELDS": 400000,
+        "HULL_DPS": 17495,
+        "SPAWN_COOLDOWN": 0,
+        "EVASIVENESS": 10,
+        "CREW": 230000,
+        "PRICE": 52000,
+        "SHIELD_DPS": 4780,
+        "SHIELD_REGEN": 2000,
+        "PIERCE_DPS": 119,
+        "ARMOR": 2160,
+        "PASSIVE_BUFF": "Exodus Fleet",
+        "SHIELDS": 400000,
+        "AA_DPS": 14,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "B-Wing": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
+          },
+          "A-Wing": {
+            "AMOUNT": 12,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Luke Skywalker": {
+            "AMOUNT": 1,
+            "DEFAULT_MODE": "Interceptor"
+          },
+          "T-65 X-Wing": {
+            "AMOUNT": 22,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "\"Home One\"",
+      "Modifiers": [
+        "Mon Cala",
+        "Unique"
+      ]
+    },
+    "Eggus Gobbus": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 0,
+        "HULL": 300000,
+        "PRICE": 1,
+        "SPAWN_COOLDOWN": 3,
+        "MAX_HULL": 300000,
+        "SHIELD_DPS": 0,
+        "EVASIVENESS": 0,
+        "SHIELD_REGEN": 20,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 70000,
+        "SHIELDS": 70000,
+        "AA_DPS": 0,
+        "CREW": 100000,
+        "SPEED": 70
+      },
+      "Name": "Eggus Gobbus",
+      "Modifiers": []
+    },
     "Assertor": {
       "Lobby_Stats": {
         "FACTION": "Empire",
@@ -11621,7 +11625,7 @@
         "HULL_DPS": 138639,
         "EVASIVENESS": 10,
         "CREW": 500000,
-        "PRICE": 250000,
+        "PRICE": 280000,
         "SPAWN_COOLDOWN": 30,
         "SHIELD_REGEN": 16560,
         "PIERCE_DPS": 1996,
@@ -11800,6 +11804,50 @@
       "Name": "Golan I",
       "Modifiers": []
     },
+    "Viscount Prototype": {
+      "Lobby_Stats": {
+        "FACTION": "New Republic",
+        "RARITY": "Mythic",
+        "PREVIOUS": "Mediator",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 15,
+        "HULL": 480000,
+        "MAX_HULL": 480000,
+        "MAX_SHIELDS": 570000,
+        "HULL_DPS": 21153,
+        "EVASIVENESS": 20,
+        "CREW": 250000,
+        "PRICE": 55000,
+        "SPAWN_COOLDOWN": 15,
+        "SHIELD_REGEN": 6000,
+        "PIERCE_DPS": 155,
+        "ARMOR": 2419.2,
+        "SHIELD_DPS": 11251,
+        "SHIELDS": 570000,
+        "AA_DPS": 54,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "E-Wing": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "T-85 X-Wing": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "K-Wing": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Attack"
+          }
+        }
+      },
+      "Name": "Viscount Prototype",
+      "Modifiers": [
+        "Mon Cala"
+      ]
+    },
     "Modular (support)": {
       "Lobby_Stats": {
         "FACTION": "Empire",
@@ -11836,45 +11884,6 @@
         }
       },
       "Name": "Modular (support)",
-      "Modifiers": []
-    },
-    "Muni-spider": {
-      "Lobby_Stats": {
-        "SKIN_TO": "Munificent",
-        "ERA": 1,
-        "RARITY": "Limited",
-        "PREVIOUS": "N/A",
-        "FACTION": "Separatist"
-      },
-      "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 27200,
-        "MAX_HULL": 27200,
-        "MAX_SHIELDS": 10200,
-        "HULL_DPS": 2471,
-        "EVASIVENESS": "37",
-        "CREW": 35000,
-        "PRICE": 2600,
-        "SPAWN_COOLDOWN": 1,
-        "SHIELD_REGEN": 204,
-        "PIERCE_DPS": 20,
-        "ARMOR": 60,
-        "SHIELD_DPS": 1016,
-        "SHIELDS": 10200,
-        "AA_DPS": 12,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "COMPLIMENT": {
-          "Vulture": {
-            "AMOUNT": 10,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Hyena": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Muni-spider",
       "Modifiers": []
     },
     "The Preacher": {
@@ -11921,7 +11930,7 @@
         "HULL_DPS": 120025,
         "EVASIVENESS": 10,
         "CREW": 500000,
-        "PRICE": 120000,
+        "PRICE": 190000,
         "SPAWN_COOLDOWN": 0,
         "SHIELD_REGEN": 22500,
         "PIERCE_DPS": 1341,
@@ -12174,49 +12183,43 @@
       "Name": "DH-Omni",
       "Modifiers": []
     },
-    "\"Night Hammer\"": {
+    "Core Ship": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 3
+        "FACTION": "Separatist",
+        "RARITY": "Rare",
+        "PREVIOUS": "Munificent",
+        "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 6,
-        "HULL": 3000000,
-        "MAX_HULL": 3000000,
-        "MAX_SHIELDS": 1500000,
-        "HULL_DPS": 115455,
-        "EVASIVENESS": 10,
-        "CREW": 500000,
-        "PRICE": 120000,
-        "SPAWN_COOLDOWN": 25,
-        "SHIELD_REGEN": 22500,
-        "PIERCE_DPS": 1384,
-        "ARMOR": 30000,
-        "SHIELD_DPS": 54977,
-        "SHIELDS": 1500000,
-        "AA_DPS": 612,
+        "SPEED": 35,
+        "HULL": 80000,
+        "MAX_HULL": 80000,
+        "MAX_SHIELDS": 30000,
+        "HULL_DPS": 2077,
+        "EVASIVENESS": 5,
+        "CREW": 70000,
+        "PRICE": 6500,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 461,
+        "PIERCE_DPS": 50,
+        "ARMOR": 200,
+        "SHIELD_DPS": 870,
+        "SHIELDS": 30000,
+        "AA_DPS": 8,
         "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "TIE/av Avenger": {
-            "AMOUNT": 28,
+          "Ginivex": {
+            "AMOUNT": 3,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/d Defender": {
-            "AMOUNT": 32,
+          "Vulture": {
+            "AMOUNT": 16,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "\"Night Hammer\"",
-      "Modifiers": [
-        "SSD"
-      ]
+      "Name": "Core Ship",
+      "Modifiers": []
     },
     "Nova": {
       "Lobby_Stats": {
@@ -12287,79 +12290,49 @@
         "Star Destroyer"
       ]
     },
-    "Titan": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Special",
-        "PREVIOUS": "",
-        "ERA": 2
-      },
-      "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 400000,
-        "MAX_HULL": 400000,
-        "MAX_SHIELDS": 300000,
-        "HULL_DPS": 27222,
-        "ABILITY": "Cloak",
-        "SPAWN_COOLDOWN": 20,
-        "EVASIVENESS": 6,
-        "CREW": 200000,
-        "PRICE": 40000,
-        "SHIELD_REGEN": 3600,
-        "PIERCE_DPS": 261,
-        "ARMOR": 2160,
-        "SHIELD_DPS": 11707,
-        "SHIELDS": 300000,
-        "AA_DPS": 63,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/in Interceptor": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/fn Fighter": {
-            "AMOUNT": 42,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Titan",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
-    },
-    "Daedalus Dreadnought": {
+    "\"Iron Fist\"": {
       "Lobby_Stats": {
         "FACTION": "Empire",
         "RARITY": "Dev",
-        "PREVIOUS": "N/A",
-        "ERA": 1
+        "PREVIOUS": "",
+        "ERA": 3
       },
       "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 200000,
-        "MAX_HULL": 200000,
-        "MAX_SHIELDS": 300000,
-        "HULL_DPS": 0,
-        "ABILITY": "Orbital Bombardment Particle Cannon",
-        "SPAWN_COOLDOWN": 1,
-        "CREW": 150000,
-        "PRICE": 20000,
-        "SHIELD_REGEN": 30,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "SHIELD_DPS": 0,
-        "SHIELDS": 300000,
-        "AA_DPS": 0,
-        "EVASIVENESS": 0,
-        "COMPLIMENT": []
+        "SPEED": 6,
+        "HULL": 3000000,
+        "MAX_HULL": 3000000,
+        "MAX_SHIELDS": 1500000,
+        "HULL_DPS": 110655,
+        "EVASIVENESS": 10,
+        "CREW": 500000,
+        "PRICE": 120000,
+        "SPAWN_COOLDOWN": 25,
+        "SHIELD_REGEN": 22500,
+        "PIERCE_DPS": 1326,
+        "ARMOR": 30000,
+        "SHIELD_DPS": 53977,
+        "SHIELDS": 1500000,
+        "AA_DPS": 612,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "TIE/av Avenger": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/d Defender": {
+            "AMOUNT": 32,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
+          }
+        }
       },
-      "Name": "Daedalus Dreadnought",
-      "Modifiers": []
+      "Name": "\"Iron Fist\"",
+      "Modifiers": [
+        "SSD"
+      ]
     },
     "Bellator Prototype": {
       "Lobby_Stats": {
@@ -12408,6 +12381,40 @@
       "Modifiers": [
         "Star Destroyer"
       ]
+    },
+    "Acclamator Transport": {
+      "Lobby_Stats": {
+        "FACTION": "Republic",
+        "RARITY": "Rare",
+        "PREVIOUS": "PDF Dreadnaught",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 50,
+        "HULL": 44200,
+        "MAX_HULL": 44200,
+        "MAX_SHIELDS": 17680,
+        "HULL_DPS": 881,
+        "EVASIVENESS": 30,
+        "CREW": 40000,
+        "PRICE": 6000,
+        "SPAWN_COOLDOWN": 0.7,
+        "SHIELD_REGEN": 272,
+        "PIERCE_DPS": 13,
+        "ARMOR": 156,
+        "SHIELD_DPS": 216,
+        "SHIELDS": 17680,
+        "AA_DPS": 14,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "LAAT": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Acclamator Transport",
+      "Modifiers": []
     },
     "Max DPS Dreadnought": {
       "Lobby_Stats": {
@@ -12520,13 +12527,13 @@
             "AMOUNT": 9,
             "DEFAULT_MODE": "Intercept"
           },
-          "BTL-B Y-Wing": {
-            "AMOUNT": 7,
-            "DEFAULT_MODE": "Attack"
-          },
           "Anakin Skywalker": {
             "AMOUNT": 1,
             "DEFAULT_MODE": "Intercept"
+          },
+          "BTL-B Y-Wing": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -12535,6 +12542,126 @@
         "Hero",
         "Star Destroyer",
         "Unique"
+      ]
+    },
+    "MC-30c": {
+      "Lobby_Stats": {
+        "FACTION": "Rebel",
+        "RARITY": "Epic",
+        "PREVIOUS": "DP-20",
+        "ERA": 2
+      },
+      "Game_Stats": {
+        "HULL_DPS": 1517,
+        "HULL": 46000,
+        "PRICE": 7000,
+        "SPAWN_COOLDOWN": 2,
+        "MAX_HULL": 46000,
+        "SHIELD_DPS": 3399,
+        "EVASIVENESS": 50,
+        "SHIELD_REGEN": 2000,
+        "PIERCE_DPS": 2,
+        "ARMOR": 110,
+        "MAX_SHIELDS": 40000,
+        "SHIELDS": 40000,
+        "AA_DPS": 15,
+        "CREW": 70000,
+        "SPEED": 60
+      },
+      "Name": "MC-30c",
+      "Modifiers": [
+        "Mon Cala"
+      ]
+    },
+    "Annihilator": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 10,
+        "HULL": 4000000,
+        "MAX_HULL": 4000000,
+        "MAX_SHIELDS": 1800000,
+        "HULL_DPS": 125378,
+        "EVASIVENESS": 5,
+        "CREW": 500000,
+        "PRICE": 320000,
+        "SPAWN_COOLDOWN": 25,
+        "SHIELD_REGEN": 25000,
+        "PIERCE_DPS": 1510,
+        "ARMOR": 35000,
+        "SHIELD_DPS": 64805,
+        "SHIELDS": 1800000,
+        "AA_DPS": 489,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "Grand Inquisitor": {
+            "AMOUNT": 2,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/av Avenger": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/in Interceptor": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "VT-49 Decimator": {
+            "AMOUNT": 2,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/d Defender": {
+            "AMOUNT": 32,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Annihilator",
+      "Modifiers": [
+        "SSD"
+      ]
+    },
+    "Dorito": {
+      "Lobby_Stats": {
+        "FACTION": "Dev",
+        "RARITY": "Dev",
+        "PREVIOUS": "",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 1000,
+        "HULL_DPS": 0,
+        "HULL": 10000000000000,
+        "PRICE": 0,
+        "SPAWN_COOLDOWN": 0,
+        "MAX_HULL": 10000000000000,
+        "SHIELD_DPS": 0,
+        "EVASIVENESS": 10000000000000,
+        "SHIELD_REGEN": 1000000000000,
+        "PIERCE_DPS": 0,
+        "ARMOR": 10000000000000,
+        "MAX_SHIELDS": 10000000000000,
+        "SHIELDS": 10000000000000,
+        "AA_DPS": 0,
+        "CREW": 0,
+        "COMPLIMENT": {
+          "Smol Dorito": {
+            "AMOUNT": 300,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Dorito",
+      "Modifiers": [
+        "Sails"
       ]
     },
     "\"Guardian\"": {
@@ -12566,13 +12693,13 @@
             "AMOUNT": 28,
             "DEFAULT_MODE": "Intercept"
           },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
           "TIE/d Defender": {
             "AMOUNT": 32,
             "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
           }
         }
       },
@@ -12580,102 +12707,6 @@
       "Modifiers": [
         "SSD"
       ]
-    },
-    "Bulwark MKI": {
-      "Lobby_Stats": {
-        "FACTION": "Separatist",
-        "RARITY": "Rare",
-        "PREVIOUS": "Core Ship",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 93600,
-        "MAX_HULL": 93600,
-        "MAX_SHIELDS": 26000,
-        "HULL_DPS": 3160,
-        "ABILITY": "Hardened Armor",
-        "SPAWN_COOLDOWN": 3.5,
-        "EVASIVENESS": "20",
-        "CREW": 70000,
-        "PRICE": 5000,
-        "SHIELD_REGEN": 306,
-        "PIERCE_DPS": 32,
-        "ARMOR": 384,
-        "SHIELD_DPS": 1152,
-        "SHIELDS": 26000,
-        "AA_DPS": 12,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
-        "COMPLIMENT": {
-          "Belbullab-22": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Hyena": {
-            "AMOUNT": 6,
-            "DEFAULT_MODE": "Attack"
-          }
-        }
-      },
-      "Name": "Bulwark MKI",
-      "Modifiers": []
-    },
-    "Warlord": {
-      "Lobby_Stats": {
-        "FACTION": "Hutt",
-        "RARITY": "Rare",
-        "PREVIOUS": "Diamond",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "CREW": 10000,
-        "HULL_DPS": 157,
-        "HULL": 3200,
-        "PRICE": 500,
-        "SPAWN_COOLDOWN": 0.2,
-        "MAX_HULL": 3200,
-        "SHIELD_DPS": 32,
-        "EVASIVENESS": 60,
-        "SHIELD_REGEN": 11,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 940,
-        "SHIELDS": 940,
-        "AA_DPS": 21,
-        "STARFIGHTER_SPAWN_COOLDOWN": 10000,
-        "SPEED": 50
-      },
-      "Name": "Warlord",
-      "Modifiers": [
-        "Sails"
-      ]
-    },
-    "Torpedo Sphere": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Mythic",
-        "PREVIOUS": "Xyston",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "HULL_DPS": 30979,
-        "HULL": 240000,
-        "PRICE": 50000,
-        "SPAWN_COOLDOWN": 8,
-        "MAX_HULL": 240000,
-        "SHIELD_DPS": 22361,
-        "EVASIVENESS": 25,
-        "SHIELD_REGEN": 830,
-        "PIERCE_DPS": 89,
-        "ARMOR": 576,
-        "MAX_SHIELDS": 76500,
-        "SHIELDS": 76500,
-        "AA_DPS": 122,
-        "CREW": 180000,
-        "SPEED": 14
-      },
-      "Name": "Torpedo Sphere",
-      "Modifiers": []
     },
     "Coronal": {
       "Lobby_Stats": {
@@ -12702,12 +12733,12 @@
         "AA_DPS": 85,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "Miy'til Fighter": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Miy'til Bomber": {
             "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Miy'til Fighter": {
+            "AMOUNT": 4,
             "DEFAULT_MODE": "Intercept"
           }
         }
@@ -12715,114 +12746,42 @@
       "Name": "Coronal",
       "Modifiers": []
     },
-    "\"Javelin\"": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 6,
-        "HULL": 2700000,
-        "MAX_HULL": 2700000,
-        "MAX_SHIELDS": 1260000,
-        "HULL_DPS": 93787,
-        "EVASIVENESS": 0,
-        "CREW": 500000,
-        "PRICE": 120000,
-        "SPAWN_COOLDOWN": 25,
-        "SHIELD_REGEN": 15120,
-        "PIERCE_DPS": 1120,
-        "ARMOR": 27000,
-        "SHIELD_DPS": 48054,
-        "SHIELDS": 1260000,
-        "AA_DPS": 391,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "TIE/sa Bomber": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/in Interceptor": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/x1 Advanced": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "\"Javelin\"",
-      "Modifiers": [
-        "SSD"
-      ]
-    },
-    "Core Ship": {
+    "Recusant": {
       "Lobby_Stats": {
         "FACTION": "Separatist",
-        "RARITY": "Rare",
-        "PREVIOUS": "Munificent",
+        "RARITY": "Epic",
+        "PREVIOUS": "Republic Dreadnought",
         "ERA": 1
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 80000,
-        "MAX_HULL": 80000,
-        "MAX_SHIELDS": 30000,
-        "HULL_DPS": 2077,
-        "EVASIVENESS": 5,
+        "SPEED": 50,
+        "HULL": 29900,
+        "MAX_HULL": 29900,
+        "MAX_SHIELDS": 15600,
+        "HULL_DPS": 1959,
+        "EVASIVENESS": 35,
         "CREW": 70000,
-        "PRICE": 6500,
-        "SPAWN_COOLDOWN": 3,
-        "SHIELD_REGEN": 461,
-        "PIERCE_DPS": 50,
-        "ARMOR": 200,
-        "SHIELD_DPS": 870,
-        "SHIELDS": 30000,
-        "AA_DPS": 8,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "PRICE": 3500,
+        "SPAWN_COOLDOWN": 1.5,
+        "SHIELD_REGEN": 278,
+        "PIERCE_DPS": 18,
+        "ARMOR": 85,
+        "SHIELD_DPS": 946,
+        "SHIELDS": 15600,
+        "AA_DPS": 9,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "Ginivex": {
-            "AMOUNT": 3,
+          "Tri-Fighter": {
+            "AMOUNT": 2,
             "DEFAULT_MODE": "Intercept"
           },
           "Vulture": {
-            "AMOUNT": 16,
+            "AMOUNT": 8,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "Core Ship",
-      "Modifiers": []
-    },
-    "GR-75": {
-      "Lobby_Stats": {
-        "FACTION": "Rebel",
-        "RARITY": "Rare",
-        "PREVIOUS": "Gozanti",
-        "ERA": 2
-      },
-      "Game_Stats": {
-        "CREW": 50000,
-        "HULL_DPS": 58,
-        "ABILITY": "Support",
-        "PRICE": 5000,
-        "SHIELD_DPS": 31,
-        "MAX_HULL": 20000,
-        "EVASIVENESS": 70,
-        "SPAWN_COOLDOWN": 5,
-        "SHIELD_REGEN": 128,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 11000,
-        "SHIELDS": 11000,
-        "AA_DPS": 58,
-        "SPEED": 100,
-        "HULL": 20000
-      },
-      "Name": "GR-75",
+      "Name": "Recusant",
       "Modifiers": []
     },
     "Vindicator": {
@@ -12859,31 +12818,43 @@
       "Name": "Vindicator",
       "Modifiers": []
     },
-    "Eggus Portablus": {
+    "HIjacked Munificent": {
       "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
+        "SKIN_TO": "Munificent",
+        "ERA": 1,
+        "RARITY": "Limited",
         "PREVIOUS": "N/A",
-        "ERA": 1
+        "FACTION": "Mando"
       },
       "Game_Stats": {
-        "HULL_DPS": 0,
-        "HULL": 70000,
-        "PRICE": 1,
-        "SPAWN_COOLDOWN": 3,
-        "MAX_HULL": 70000,
-        "SHIELD_DPS": 0,
-        "EVASIVENESS": 0,
-        "SHIELD_REGEN": 20,
-        "PIERCE_DPS": 0,
-        "ARMOR": 0,
-        "MAX_SHIELDS": 35000,
-        "SHIELDS": 35000,
-        "AA_DPS": 0,
-        "CREW": 100000,
-        "SPEED": 70
+        "SPEED": 50,
+        "HULL": 35360,
+        "MAX_HULL": 35360,
+        "MAX_SHIELDS": 13260,
+        "HULL_DPS": 2471,
+        "EVASIVENESS": "37",
+        "CREW": 35000,
+        "PRICE": 2600,
+        "SPAWN_COOLDOWN": 1,
+        "SHIELD_REGEN": 265,
+        "PIERCE_DPS": 20,
+        "ARMOR": 78,
+        "SHIELD_DPS": 1016,
+        "SHIELDS": 13260,
+        "AA_DPS": 12,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "Hyena": {
+            "AMOUNT": 2,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Vulture": {
+            "AMOUNT": 10,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Eggus Portablus",
+      "Name": "HIjacked Munificent",
       "Modifiers": []
     },
     "Immobilizer": {
@@ -12921,34 +12892,109 @@
       "Name": "Immobilizer",
       "Modifiers": []
     },
-    "Allegiance": {
+    "Eggus Portablus": {
       "Lobby_Stats": {
         "FACTION": "Empire",
-        "RARITY": "Mythic",
-        "PREVIOUS": "Keldabe",
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 0,
+        "HULL": 70000,
+        "PRICE": 1,
+        "SPAWN_COOLDOWN": 3,
+        "MAX_HULL": 70000,
+        "SHIELD_DPS": 0,
+        "EVASIVENESS": 0,
+        "SHIELD_REGEN": 20,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 35000,
+        "SHIELDS": 35000,
+        "AA_DPS": 0,
+        "CREW": 100000,
+        "SPEED": 70
+      },
+      "Name": "Eggus Portablus",
+      "Modifiers": []
+    },
+    "Christmas Tree Transport": {
+      "Lobby_Stats": {
+        "SKIN_TO": "Acclamator Transport",
+        "ERA": 1,
+        "RARITY": "Limited",
+        "PREVIOUS": "N/A",
+        "FACTION": "Republic"
+      },
+      "Game_Stats": {
+        "SPEED": 50,
+        "HULL": 34000,
+        "MAX_HULL": 34000,
+        "MAX_SHIELDS": 13600,
+        "HULL_DPS": 881,
+        "EVASIVENESS": 30,
+        "CREW": 40000,
+        "PRICE": 6000,
+        "SPAWN_COOLDOWN": 0.7,
+        "SHIELD_REGEN": 209,
+        "PIERCE_DPS": 13,
+        "ARMOR": 120,
+        "SHIELD_DPS": 216,
+        "SHIELDS": 13600,
+        "AA_DPS": 14,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "LAAT": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Christmas Tree Transport",
+      "Modifiers": []
+    },
+    "Quasar": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Rare",
+        "PREVIOUS": "Ton Falk",
         "ERA": 2
       },
       "Game_Stats": {
-        "HULL_DPS": 23395,
-        "HULL": 300000,
-        "PRICE": 40000,
-        "SPAWN_COOLDOWN": 10,
-        "MAX_HULL": 300000,
-        "SHIELD_DPS": 8972,
-        "EVASIVENESS": 10,
-        "SHIELD_REGEN": 2880,
-        "PIERCE_DPS": 252,
-        "ARMOR": 1530,
-        "MAX_SHIELDS": 225200,
-        "SHIELDS": 225200,
-        "AA_DPS": 15,
-        "CREW": 180000,
-        "SPEED": 20
+        "SPEED": 40,
+        "HULL": 36000,
+        "MAX_HULL": 36000,
+        "MAX_SHIELDS": 16800,
+        "HULL_DPS": 571,
+        "EVASIVENESS": 50,
+        "CREW": 40000,
+        "PRICE": 2000,
+        "SPAWN_COOLDOWN": 1.5,
+        "SHIELD_REGEN": 152,
+        "PIERCE_DPS": 4,
+        "ARMOR": 43,
+        "SHIELD_DPS": 227,
+        "SHIELDS": 16800,
+        "AA_DPS": 31,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "COMPLIMENT": {
+          "TIE/sa Bomber": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/in Interceptor": {
+            "AMOUNT": 7,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/fn Fighter": {
+            "AMOUNT": 24,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
       },
-      "Name": "Allegiance",
-      "Modifiers": [
-        "Star Destroyer"
-      ]
+      "Name": "Quasar",
+      "Modifiers": []
     },
     "\"Constrainer\"": {
       "Lobby_Stats": {
@@ -13013,235 +13059,6 @@
       "Name": "The Shepherd",
       "Modifiers": []
     },
-    "Viscount Prototype": {
-      "Lobby_Stats": {
-        "FACTION": "New Republic",
-        "RARITY": "Mythic",
-        "PREVIOUS": "Mediator",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 15,
-        "HULL": 480000,
-        "MAX_HULL": 480000,
-        "MAX_SHIELDS": 570000,
-        "HULL_DPS": 21153,
-        "EVASIVENESS": 20,
-        "CREW": 250000,
-        "PRICE": 55000,
-        "SPAWN_COOLDOWN": 15,
-        "SHIELD_REGEN": 6000,
-        "PIERCE_DPS": 155,
-        "ARMOR": 2419.2,
-        "SHIELD_DPS": 11251,
-        "SHIELDS": 570000,
-        "AA_DPS": 54,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "T-85 X-Wing": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "E-Wing": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "K-Wing": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Attack"
-          }
-        }
-      },
-      "Name": "Viscount Prototype",
-      "Modifiers": [
-        "Mon Cala"
-      ]
-    },
-    "\"Iron Fist\"": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 6,
-        "HULL": 3000000,
-        "MAX_HULL": 3000000,
-        "MAX_SHIELDS": 1500000,
-        "HULL_DPS": 110655,
-        "EVASIVENESS": 10,
-        "CREW": 500000,
-        "PRICE": 120000,
-        "SPAWN_COOLDOWN": 25,
-        "SHIELD_REGEN": 22500,
-        "PIERCE_DPS": 1326,
-        "ARMOR": 30000,
-        "SHIELD_DPS": 53977,
-        "SHIELDS": 1500000,
-        "AA_DPS": 612,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "TIE/av Avenger": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/d Defender": {
-            "AMOUNT": 32,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          }
-        }
-      },
-      "Name": "\"Iron Fist\"",
-      "Modifiers": [
-        "SSD"
-      ]
-    },
-    "Tarrada": {
-      "Lobby_Stats": {
-        "FACTION": "Hutt",
-        "RARITY": "Common",
-        "PREVIOUS": "Republic Arquitens",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "HULL_DPS": 907,
-        "HULL": 10000,
-        "PRICE": 1000,
-        "SPAWN_COOLDOWN": 2,
-        "MAX_HULL": 10000,
-        "SHIELD_DPS": 366,
-        "EVASIVENESS": 40,
-        "SHIELD_REGEN": 47,
-        "PIERCE_DPS": 10,
-        "ARMOR": 20,
-        "MAX_SHIELDS": 5000,
-        "SHIELDS": 5000,
-        "AA_DPS": 4,
-        "CREW": 40000,
-        "SPEED": 50
-      },
-      "Name": "Tarrada",
-      "Modifiers": [
-        "Sails"
-      ]
-    },
-    "Strike (support)": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 63,
-        "HULL": 14000,
-        "MAX_HULL": 14000,
-        "MAX_SHIELDS": 7000,
-        "HULL_DPS": 646,
-        "EVASIVENESS": 40,
-        "CREW": 20000,
-        "PRICE": 1000,
-        "SPAWN_COOLDOWN": 0.7,
-        "SHIELD_REGEN": 90,
-        "PIERCE_DPS": 2,
-        "ARMOR": 20,
-        "SHIELD_DPS": 289,
-        "SHIELDS": 7000,
-        "AA_DPS": 146,
-        "STARFIGHTER_SPAWN_COOLDOWN": 15,
-        "COMPLIMENT": {
-          "XG-1 Starwing": {
-            "AMOUNT": 4,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Strike (support)",
-      "Modifiers": []
-    },
-    "\"Whelm\"": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Dev",
-        "PREVIOUS": "",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 6,
-        "HULL": 3000000,
-        "MAX_HULL": 3000000,
-        "MAX_SHIELDS": 1500000,
-        "HULL_DPS": 110655,
-        "EVASIVENESS": 10,
-        "CREW": 500000,
-        "PRICE": 120000,
-        "SPAWN_COOLDOWN": 25,
-        "SHIELD_REGEN": 22500,
-        "PIERCE_DPS": 1326,
-        "ARMOR": 30000,
-        "SHIELD_DPS": 53977,
-        "SHIELDS": 1500000,
-        "AA_DPS": 612,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "TIE/av Avenger": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "TIE/ca Punisher": {
-            "AMOUNT": 14,
-            "DEFAULT_MODE": "Attack"
-          },
-          "TIE/d Defender": {
-            "AMOUNT": 32,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "\"Whelm\"",
-      "Modifiers": [
-        "SSD"
-      ]
-    },
-    "Bothan": {
-      "Lobby_Stats": {
-        "FACTION": "New Republic",
-        "RARITY": "Epic",
-        "PREVIOUS": "Mon Mothma",
-        "ERA": 3
-      },
-      "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 120000,
-        "MAX_HULL": 120000,
-        "MAX_SHIELDS": 60000,
-        "HULL_DPS": 8276,
-        "EVASIVENESS": 35,
-        "CREW": 70000,
-        "PRICE": 7000,
-        "SPAWN_COOLDOWN": 2,
-        "SHIELD_REGEN": 900,
-        "PIERCE_DPS": 36,
-        "ARMOR": 504,
-        "SHIELD_DPS": 5221,
-        "SHIELDS": 60000,
-        "AA_DPS": 54,
-        "STARFIGHTER_SPAWN_COOLDOWN": 25,
-        "COMPLIMENT": {
-          "E-Wing": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Bothan",
-      "Modifiers": []
-    },
     "Carrier FAV7 \"Warlord\"": {
       "Lobby_Stats": {
         "FACTION": "Empire",
@@ -13292,6 +13109,141 @@
       "Name": "Carrier FAV7 \"Warlord\"",
       "Modifiers": []
     },
+    "\"Whelm\"": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 6,
+        "HULL": 3000000,
+        "MAX_HULL": 3000000,
+        "MAX_SHIELDS": 1500000,
+        "HULL_DPS": 110655,
+        "EVASIVENESS": 10,
+        "CREW": 500000,
+        "PRICE": 120000,
+        "SPAWN_COOLDOWN": 25,
+        "SHIELD_REGEN": 22500,
+        "PIERCE_DPS": 1326,
+        "ARMOR": 30000,
+        "SHIELD_DPS": 53977,
+        "SHIELDS": 1500000,
+        "AA_DPS": 612,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "TIE/av Avenger": {
+            "AMOUNT": 28,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/d Defender": {
+            "AMOUNT": 32,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "TIE/ca Punisher": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Attack"
+          }
+        }
+      },
+      "Name": "\"Whelm\"",
+      "Modifiers": [
+        "SSD"
+      ]
+    },
+    "Consular": {
+      "Lobby_Stats": {
+        "FACTION": "Republic",
+        "RARITY": "Uncommon",
+        "PREVIOUS": "C70 Charger",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 319,
+        "HULL": 6700,
+        "PRICE": 550,
+        "SPAWN_COOLDOWN": 0.7,
+        "MAX_HULL": 6700,
+        "SHIELD_DPS": 113,
+        "EVASIVENESS": 65,
+        "SHIELD_REGEN": 30,
+        "PIERCE_DPS": 2,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 3200,
+        "SHIELDS": 3200,
+        "AA_DPS": 58,
+        "CREW": 15000,
+        "SPEED": 13
+      },
+      "Name": "Consular",
+      "Modifiers": []
+    },
+    "Strike (support)": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Dev",
+        "PREVIOUS": "",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 63,
+        "HULL": 14000,
+        "MAX_HULL": 14000,
+        "MAX_SHIELDS": 7000,
+        "HULL_DPS": 646,
+        "EVASIVENESS": 40,
+        "CREW": 20000,
+        "PRICE": 1000,
+        "SPAWN_COOLDOWN": 0.7,
+        "SHIELD_REGEN": 90,
+        "PIERCE_DPS": 2,
+        "ARMOR": 20,
+        "SHIELD_DPS": 289,
+        "SHIELDS": 7000,
+        "AA_DPS": 146,
+        "STARFIGHTER_SPAWN_COOLDOWN": 15,
+        "COMPLIMENT": {
+          "XG-1 Starwing": {
+            "AMOUNT": 4,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Strike (support)",
+      "Modifiers": []
+    },
+    "Resurrection Allegiance": {
+      "Lobby_Stats": {
+        "SKIN_TO": "Allegiance",
+        "ERA": 2,
+        "RARITY": "Limited",
+        "PREVIOUS": "N/A",
+        "FACTION": "Empire"
+      },
+      "Game_Stats": {
+        "HULL_DPS": 23395,
+        "HULL": 300000,
+        "PRICE": 40000,
+        "SPAWN_COOLDOWN": 10,
+        "MAX_HULL": 300000,
+        "SHIELD_DPS": 8972,
+        "EVASIVENESS": 10,
+        "SHIELD_REGEN": 2880,
+        "PIERCE_DPS": 252,
+        "ARMOR": 1530,
+        "MAX_SHIELDS": 225200,
+        "SHIELDS": 225200,
+        "AA_DPS": 15,
+        "CREW": 180000,
+        "SPEED": 20
+      },
+      "Name": "Resurrection Allegiance",
+      "Modifiers": [
+        "Star Destroyer"
+      ]
+    },
     "Imperial Venator": {
       "Lobby_Stats": {
         "FACTION": "Empire",
@@ -13339,6 +13291,72 @@
       "Modifiers": [
         "Star Destroyer"
       ]
+    },
+    "\"Independence\"": {
+      "Lobby_Stats": {
+        "SKIN_TO": "Praetor MKII",
+        "ERA": 2,
+        "RARITY": "Limited",
+        "PREVIOUS": "N/A",
+        "FACTION": "Empire"
+      },
+      "Game_Stats": {
+        "SPEED": 7,
+        "HULL": 2016000,
+        "MAX_HULL": 2016000,
+        "MAX_SHIELDS": 720000,
+        "HULL_DPS": 36886,
+        "EVASIVENESS": 0,
+        "CREW": 350000,
+        "PRICE": 90000,
+        "SPAWN_COOLDOWN": 12,
+        "SHIELD_REGEN": 1000,
+        "PIERCE_DPS": 502,
+        "ARMOR": 20160,
+        "SHIELD_DPS": 14205,
+        "SHIELDS": 720000,
+        "AA_DPS": 156,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "TIE/sa Bomber": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/fn Fighter": {
+            "AMOUNT": 14,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "\"Independence\"",
+      "Modifiers": []
+    },
+    "item": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Mod",
+        "PREVIOUS": "N/A",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "HULL_DPS": 0,
+        "HULL": 100,
+        "PRICE": 0,
+        "SPAWN_COOLDOWN": 1,
+        "MAX_HULL": 100,
+        "SHIELD_DPS": 0,
+        "EVASIVENESS": 0,
+        "SHIELD_REGEN": 10,
+        "PIERCE_DPS": 0,
+        "ARMOR": 0,
+        "MAX_SHIELDS": 10,
+        "SHIELDS": 10,
+        "AA_DPS": 0,
+        "CREW": 0,
+        "SPEED": 100
+      },
+      "Name": "item",
+      "Modifiers": []
     },
     "Gifted Home One": {
       "Lobby_Stats": {
@@ -13424,121 +13442,6 @@
       "Name": "Sweet Dreadnought",
       "Modifiers": []
     },
-    "\"Pride of the Core\"": {
-      "Lobby_Stats": {
-        "FACTION": "Republic",
-        "RARITY": "Limited",
-        "PREVIOUS": "",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "SPEED": 20,
-        "HULL": 1430000,
-        "MAX_HULL": 1430000,
-        "MAX_SHIELDS": 704000,
-        "HULL_DPS": 62263,
-        "EVASIVENESS": 0,
-        "CREW": 500000,
-        "PRICE": 110000,
-        "SPAWN_COOLDOWN": 0,
-        "SHIELD_REGEN": 10710,
-        "PIERCE_DPS": 815,
-        "ARMOR": 15300,
-        "SHIELD_DPS": 24745,
-        "SHIELDS": 704000,
-        "AA_DPS": 131,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
-        "COMPLIMENT": {
-          "BTL-B Y-Wing": {
-            "AMOUNT": 10,
-            "DEFAULT_MODE": "Attack"
-          },
-          "Z-95 Headhunter": {
-            "AMOUNT": 28,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "ARC-170": {
-            "AMOUNT": 10,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "\"Pride of the Core\"",
-      "Modifiers": [
-        "SSD"
-      ]
-    },
-    "Raider": {
-      "Lobby_Stats": {
-        "FACTION": "Empire",
-        "RARITY": "Rare",
-        "PREVIOUS": "DP-20",
-        "ERA": 2
-      },
-      "Game_Stats": {
-        "SPEED": 100,
-        "HULL_DPS": 577,
-        "HULL": 6500,
-        "PRICE": 800,
-        "SPAWN_COOLDOWN": 0.7,
-        "MAX_HULL": 6500,
-        "SHIELD_DPS": 409,
-        "EVASIVENESS": 60,
-        "SHIELD_REGEN": 200,
-        "PIERCE_DPS": 0,
-        "ARMOR": 14,
-        "MAX_SHIELDS": 2000,
-        "SHIELDS": 2000,
-        "AA_DPS": 79,
-        "CREW": 15000,
-        "COMPLIMENT": {
-          "TIE/fn Fighter": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "Raider",
-      "Modifiers": []
-    },
-    "C-9979": {
-      "Lobby_Stats": {
-        "FACTION": "Separatist",
-        "RARITY": "Rare",
-        "PREVIOUS": "",
-        "ERA": 1
-      },
-      "Game_Stats": {
-        "SPEED": 50,
-        "HULL": 9000,
-        "MAX_HULL": 9000,
-        "MAX_SHIELDS": 3000,
-        "HULL_DPS": 374,
-        "EVASIVENESS": "20",
-        "CREW": 40000,
-        "PRICE": 1000,
-        "SPAWN_COOLDOWN": 1,
-        "SHIELD_REGEN": 32,
-        "PIERCE_DPS": 3,
-        "ARMOR": 45,
-        "SHIELD_DPS": 101,
-        "SHIELDS": 3000,
-        "AA_DPS": 12,
-        "STARFIGHTER_SPAWN_COOLDOWN": 5,
-        "COMPLIMENT": {
-          "Hyena": {
-            "AMOUNT": 2,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "Vulture": {
-            "AMOUNT": 8,
-            "DEFAULT_MODE": "Intercept"
-          }
-        }
-      },
-      "Name": "C-9979",
-      "Modifiers": []
-    },
     "Allocator": {
       "Lobby_Stats": {
         "FACTION": "Separatist",
@@ -13579,6 +13482,109 @@
         }
       },
       "Name": "Allocator",
+      "Modifiers": []
+    },
+    "C-9979": {
+      "Lobby_Stats": {
+        "FACTION": "Separatist",
+        "RARITY": "Rare",
+        "PREVIOUS": "",
+        "ERA": 1
+      },
+      "Game_Stats": {
+        "SPEED": 50,
+        "HULL": 9000,
+        "MAX_HULL": 9000,
+        "MAX_SHIELDS": 3000,
+        "HULL_DPS": 374,
+        "EVASIVENESS": "20",
+        "CREW": 40000,
+        "PRICE": 1000,
+        "SPAWN_COOLDOWN": 1,
+        "SHIELD_REGEN": 32,
+        "PIERCE_DPS": 3,
+        "ARMOR": 45,
+        "SHIELD_DPS": 101,
+        "SHIELDS": 3000,
+        "AA_DPS": 12,
+        "STARFIGHTER_SPAWN_COOLDOWN": 5,
+        "COMPLIMENT": {
+          "Vulture": {
+            "AMOUNT": 8,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "Hyena": {
+            "AMOUNT": 2,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "C-9979",
+      "Modifiers": []
+    },
+    "Jack o' doom": {
+      "Lobby_Stats": {
+        "FACTION": "Empire",
+        "RARITY": "Limited",
+        "PREVIOUS": "",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "HULL_DPS": 30979,
+        "HULL": 240000,
+        "PRICE": 50000,
+        "SPAWN_COOLDOWN": 8,
+        "MAX_HULL": 240000,
+        "SHIELD_DPS": 22361,
+        "EVASIVENESS": 25,
+        "SHIELD_REGEN": 830,
+        "PIERCE_DPS": 89,
+        "ARMOR": 576,
+        "MAX_SHIELDS": 76500,
+        "SHIELDS": 76500,
+        "AA_DPS": 122,
+        "CREW": 180000,
+        "SPEED": 14
+      },
+      "Name": "Jack o' doom",
+      "Modifiers": []
+    },
+    "Nebula": {
+      "Lobby_Stats": {
+        "FACTION": "New Republic",
+        "RARITY": "Mythic",
+        "PREVIOUS": "Republic Class",
+        "ERA": 3
+      },
+      "Game_Stats": {
+        "SPEED": 40,
+        "HULL": 180000,
+        "MAX_HULL": 180000,
+        "MAX_SHIELDS": 111400,
+        "HULL_DPS": 16350,
+        "EVASIVENESS": 30,
+        "CREW": 100000,
+        "PRICE": 17000,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 2025,
+        "PIERCE_DPS": 146,
+        "ARMOR": 540,
+        "SHIELD_DPS": 7557,
+        "SHIELDS": 111400,
+        "AA_DPS": 54,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "COMPLIMENT": {
+          "T-85 X-Wing": {
+            "AMOUNT": 9,
+            "DEFAULT_MODE": "Intercept"
+          },
+          "E-Wing": {
+            "AMOUNT": 3,
+            "DEFAULT_MODE": "Intercept"
+          }
+        }
+      },
+      "Name": "Nebula",
       "Modifiers": []
     },
     "Ton Falk": {
@@ -13700,13 +13706,13 @@
         "AA_DPS": 15,
         "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "A-Wing": {
-            "AMOUNT": 5,
-            "DEFAULT_MODE": "Intercept"
-          },
           "Y-Wing": {
             "AMOUNT": 5,
             "DEFAULT_MODE": "Attack"
+          },
+          "A-Wing": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Intercept"
           },
           "T-65 X-Wing": {
             "AMOUNT": 9,
@@ -13719,45 +13725,49 @@
         "Mon Cala"
       ]
     },
-    "\"Jupiter's Odyssey\"": {
+    "Shadow ISD": {
       "Lobby_Stats": {
-        "FACTION": "New Republic",
-        "RARITY": "Special",
-        "PREVIOUS": "",
-        "ERA": 3
+        "SKIN_TO": "ISD II",
+        "ERA": 2,
+        "RARITY": "Dev",
+        "PREVIOUS": "N/A",
+        "FACTION": "Empire"
       },
       "Game_Stats": {
-        "SPEED": 40,
+        "SPEED": 35,
         "HULL": 180000,
         "MAX_HULL": 180000,
-        "MAX_SHIELDS": 111400,
-        "HULL_DPS": 16350,
-        "EVASIVENESS": 30,
+        "MAX_SHIELDS": 103700,
+        "HULL_DPS": 12615,
+        "EVASIVENESS": 25,
         "CREW": 100000,
-        "PRICE": 17000,
-        "SPAWN_COOLDOWN": 0,
-        "SHIELD_REGEN": 2025,
-        "PIERCE_DPS": 146,
-        "ARMOR": 540,
-        "SHIELD_DPS": 8651,
-        "SHIELDS": 111400,
-        "AA_DPS": 54,
-        "STARFIGHTER_SPAWN_COOLDOWN": 30,
+        "PRICE": 18500,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 1440,
+        "PIERCE_DPS": 120,
+        "ARMOR": 778,
+        "SHIELD_DPS": 6585,
+        "SHIELDS": 103700,
+        "AA_DPS": 0,
+        "STARFIGHTER_SPAWN_COOLDOWN": 20,
         "COMPLIMENT": {
-          "B-Wing": {
-            "AMOUNT": 10,
+          "TIE/sa Bomber": {
+            "AMOUNT": 5,
+            "DEFAULT_MODE": "Attack"
+          },
+          "TIE/in Interceptor": {
+            "AMOUNT": 5,
             "DEFAULT_MODE": "Intercept"
           },
-          "E-Wing": {
-            "AMOUNT": 6,
+          "TIE/fn Fighter": {
+            "AMOUNT": 12,
             "DEFAULT_MODE": "Intercept"
           }
         }
       },
-      "Name": "\"Jupiter's Odyssey\"",
+      "Name": "Shadow ISD",
       "Modifiers": [
-        "Hero",
-        "Unique"
+        "Star Destroyer"
       ]
     },
     "Bunny Arquitens": {
@@ -13788,50 +13798,40 @@
       "Name": "Bunny Arquitens",
       "Modifiers": []
     },
-    "\"Anakin Solo\"": {
+    "Procursator": {
       "Lobby_Stats": {
-        "FACTION": "Galactic Alliance",
-        "RARITY": "Limited",
-        "PREVIOUS": "",
-        "ERA": 1
+        "FACTION": "Empire",
+        "RARITY": "Epic",
+        "PREVIOUS": "Victory II",
+        "ERA": 2
       },
       "Game_Stats": {
-        "SPEED": 35,
-        "HULL": 190000,
-        "MAX_HULL": 190000,
-        "MAX_SHIELDS": 113700,
-        "HULL_DPS": 13427,
-        "EVASIVENESS": 25,
-        "CREW": 100000,
-        "PRICE": 20000,
-        "SPAWN_COOLDOWN": 0,
-        "SHIELD_REGEN": 1440,
-        "PIERCE_DPS": 157,
-        "ARMOR": 778,
-        "SHIELD_DPS": 5965,
-        "SHIELDS": 113700,
-        "AA_DPS": 0,
-        "STARFIGHTER_SPAWN_COOLDOWN": 20,
+        "SPEED": 40,
+        "HULL": 84000,
+        "MAX_HULL": 84000,
+        "MAX_SHIELDS": 39800,
+        "HULL_DPS": 7607,
+        "EVASIVENESS": 30,
+        "CREW": 90000,
+        "PRICE": 9000,
+        "SPAWN_COOLDOWN": 3,
+        "SHIELD_REGEN": 455,
+        "PIERCE_DPS": 78,
+        "ARMOR": 277,
+        "SHIELD_DPS": 2353,
+        "SHIELDS": 39800,
+        "AA_DPS": 15,
+        "STARFIGHTER_SPAWN_COOLDOWN": 30,
         "COMPLIMENT": {
-          "E-Wing": {
-            "AMOUNT": 5,
+          "TIE/fn Fighter": {
+            "AMOUNT": 10,
             "DEFAULT_MODE": "Intercept"
-          },
-          "T-85 X-Wing": {
-            "AMOUNT": 12,
-            "DEFAULT_MODE": "Intercept"
-          },
-          "K-Wing": {
-            "AMOUNT": 3,
-            "DEFAULT_MODE": "Attack"
           }
         }
       },
-      "Name": "\"Anakin Solo\"",
+      "Name": "Procursator",
       "Modifiers": [
-        "Hero",
-        "Star Destroyer",
-        "Unique"
+        "Star Destroyer"
       ]
     },
     "Executor": {
@@ -13849,7 +13849,7 @@
         "HULL_DPS": 111709,
         "EVASIVENESS": 10,
         "CREW": 500000,
-        "PRICE": 120000,
+        "PRICE": 200000,
         "SPAWN_COOLDOWN": 25,
         "SHIELD_REGEN": 22500,
         "PIERCE_DPS": 1279,
@@ -13879,6 +13879,6 @@
       ]
     }
   },
-  "place_version": 7526,
-  "sent_at": 1796155858
+  "place_version": 7530,
+  "sent_at": 1796481729
 }
